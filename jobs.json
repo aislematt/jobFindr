@@ -1,78 +1,42 @@
 {
-  "last_updated": "2026-12-09T07:23:53.937233+00:00",
-  "job_count": 6,
+  "last_updated": "2026-12-10T01:13:14.275762+00:00",
+  "job_count": 3,
   "jobs": [
     {
-      "id": "SlBDRU9rSEp5NE5HYTNPckFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbU00VjJ0SmVEUmxTbk10TjBGeWVXeFZVemxDV25GSmFVaEJTbGhtUTA1UFUwczVZVFV4T0VWNVozRlRVakJYWm5Cb1ZYaHVXR1JPYWpWSVNVTk9WSE5KT1V4S1FXWTRXVFkzVm5aU2FqUnFlSFpVZWt4bk5rRTNUM0psVTB4RFlrSlVXSGRoY2t0S09FOW9XUzFvVlRGVVMxaHRRamhpTTFBeWNtMTJZblEyZVZOWFVXUVNGelozUlZwaE4zVm1RWFJRYUd0UVNWQjZZamRyTWtGbkdpSkJTRTR3UlRkRlNIWnpRakpxVVRWWVpWOUdUbWMxZFhWaGR6Qllka3MxY1ZaMzpkNmVkMDAyZQ",
+      "id": "a3pZQUpTcGk4eDZoa0lCV0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVk16WDBrNGMzUlNTVE5hUzFWTFRrWm9ja1EwY0c1WFpYb3dPRnBRWjNsRlMySkpNbDk0VTJoWlUwRk5PV2RJTkdNMmRrTTBWMWhsUW5neU5taHZPVmcwUkVWTVVrcGtVbEpyT1V4NE1tcDVUVkZEYlZOdFJXbDRPR0ZDTTNwWFpHRk1RWEU0WXpSa01GcDJVbWxyVEU1bllsUnhXSGhuVVZoMWVGZElRM2R3Ym1WdVZFd1NGMnhmZDFwaE5FZzBTRXRwU0hoak9GQXlka3RMZDFGekdpSkJTRTR3UlRkSVVVeG9NRVJEYzB0WWJrWTFiRkoxWkU1MlJXaFpNVlZSYkRkQjplYjI0M2VmZg",
+      "title": "Strategic Growth Director, Health",
+      "company": "HDR",
+      "location": "Pennington, New Jersey",
+      "is_remote": false,
+      "date_posted": "2026-12-09T10:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://www.linkedin.com/jobs/view/strategic-growth-director-health-at-hdr-4483674855",
+      "description_snippet": "At HDR, our employee-owners are fully engaged in creating a welcoming environment where each of us is valued and respected, a place where everyone is empowered to bring their authentic selves and nove",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpZOYTwC2uVHzOKE6XD_akQWQpyl9cxAkRQam-&s=0"
+    },
+    {
+      "id": "SlBDRU9rSEp5NE5HYTNPckFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVEo0U0RBemJEUjBTWEJ1TkdjMWRUaG5abVF0ZVVRd1RGcHpNa1kwY1RWMVIwSTBlRGg1V25oNVdWcGZOMnhaUzNKV1UxUjBlR2xyU0RVMlNVTmFTakZqWkRoU1FuWkxOamRJVnkxU1JUQTBRalpNUWxoUE0wMXJWMGR0U25WUVh5MWpUR3RrVEdGSWFVMVZTRTV1UjNwVVZqbERVVmt4UW1sTE4zTktVRVZZYUZoaVkyNFNGMmRRZDFwaExXNTNTMlJVWjNkT05GQjJjSEpOTUZGdkdpSkJTRTR3UlRkRmRETlRlR2hKTVdKak5WYzNhRWMzYmxSQldTMDVlRlJoWjNGUjpkNmVkMDAyZQ",
       "title": "Director of Women\u2019s Health Services (OB/GYN)",
       "company": "North Hudson Community Action Corporation (NHCAC)",
       "location": "West New York, New Jersey",
       "is_remote": false,
-      "date_posted": "2026-12-08T19:00:00.000Z",
+      "date_posted": "2026-12-09T00:00:00.000Z",
       "salary": "",
       "apply_link": "https://www.indeed.com/viewjob?jk=2aeed68dacf1f67d",
       "description_snippet": "December 8, 2026 Dawn Castella\n\n\u2022 Full Time\n\n\u2022 West New York, NJ\n\n\u2022 Posted 8 hours ago\n\n\u2022 $230,000 - $250,000 USD / Year\n\nNHCAC\n\nPosition Title: Director of Women\u2019s Health Services (OB/GYN)\n\nDepartmen",
       "employer_logo": null
     },
     {
-      "id": "Mm9PNFctd05zNC0xZ0JrOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbXhYVGxRd2JHeFlWRUpITWpOT1JXVlRkSGRpV1hKc1VWOXpXRGhPY0VJMGJXTnJSR3BxVFdsNWRuZHlRalp0UzBZMk1teFViVWRqTUZGSE5EaFhRamRTZDB0U2IzbEpNa1J5ZEhSdGRqY3lSVXgyTlROTVZVMWZRa3BWVWxKeU1XTllhaTE0Tms5V2RFSXlWMk54ZVZoV2RUTjZialYwWVRsc1YxY3hkemd4V0hoZk4xZ1NGeTEzUlZwaE9TMVhUR042V1RWT2IxQTNiMlV0TmxGakdpSkJTRTR3UlRkRlp6TlRZVkV6Y21GWFVuRnJaRlJYVEVwd2JYY3hWa1pYWkdaQjo4NDc3NzRmMw",
-      "title": "Senior Strategy Leader - Full-time",
-      "company": "IQVIA",
-      "location": "Montclair, New Jersey",
+      "id": "Qm9tMGR1VXNJWkE4TUtFaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWEkyYlVFMFkyUlRaR3BoTFhocFJFTk1jMGRPZWt3dGJXdE1lWGhKUWpkdWIyZzBhREJ6ZUZKV2RXcHVNa3QzZDNsNWJtUm1hMDlpYkVZMGMzSjZUbTlEZDI1RVRsUmZORU5vVFZCQ1JpMTZWR2xITTJJd01YTlBlR2xRUkRoWFQwRjNWRVZHVjE4MVRtbFFjWFpGZVc1T2RYRlVORVEwYW5KSmNrSnpjV015VVMxRlpqQVNGMnhmZDFwaE5FZzBTRXRwU0hoak9GQXlka3RMZDFGekdpSkJTRTR3UlRkSFRVVmxiV2xVYkVsTldUUnRNREZ2UTFreFRVZEhUM2gwZUdKUjphNjRjM2Q1Yg",
+      "title": "VP, Healthcare Brand & Omnichannel Experience Strategy",
+      "company": "PROPELLER",
+      "location": "Summit, New Jersey",
       "is_remote": false,
-      "date_posted": "2026-12-08T19:00:00.000Z",
+      "date_posted": "2026-12-09T00:00:00.000Z",
       "salary": "",
-      "apply_link": "https://www.snagajob.com/jobs/1318639757",
-      "description_snippet": "Montclair, New Jersey, United States of America\n\nFull time\n\nR1564943\n\u2022 *Senior Strategy Leader**\n\u2022 *Purplemoon, an IQVIA Business**\n\u2022 *About Purplemoon**\n\nPurplemoon, an IQVIA company, is an award-win",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS27MChWMjmnoidt4UnEWC9dOcssVH_UUSyYlf1&s=0"
-    },
-    {
-      "id": "N09DQ0o1UWxZYmVETlA4LUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXakJXZEdRNWNIVjNNSGhNYm1kd09YaGFTRGgyZFhOaFgyOXFPVGRaTUVsa01pMDFUVVpVTWtaSFlrbHVSMms1T1hOUFEzbFlhbEZPU1hGQ1pYbHpRVGhwWms1NFkxQlFMV2t6WDNsQ1ZIbFdTVVJvZWtaMk1GWldkV3hWY1dZME5XVTNUbmhxTjBsUVRYcDNZWG96VGs0emEzVk1aakE0U0dOSlZYVjJiekJ6WldZMk5GWVNGeTEzUlZwaE9TMVhUR042V1RWT2IxQTNiMlV0TmxGakdpSkJTRTR3UlRkSFQyNTNVMGhtVEVsZk5rcGZWMjlQU1VSbGRIbFdPRXB2YW1SbjpmZmE5Mzk1OA",
-      "title": "Manager Marketing",
-      "company": "Schwarzman Animal Medical Center",
-      "location": "New City, New York",
-      "is_remote": false,
-      "date_posted": "2026-12-08T13:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://talents.vaia.com/companies/schwarzman-animal-medical-center/new-city/manager-marketing-276218270/",
-      "description_snippet": "Sr Manager of Marketing & Communications\n\nWe are seeking a passionate, dynamic, and proactive professional to join our veterinary hospital as the Senior Manager of Marketing and Communications . This ",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK8jQYFVv8qkc6UXQie1B7Yy-X0IwBPxh09rdx&s=0"
-    },
-    {
-      "id": "Q2VkV3ZPVmNlTTJ5M3EwbEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa1ZRZURkWlRXRTRTWEp4U25KbVVURXhWVE5KYTFSVFdIWndVVWM1Wm1ka2MyRmhURGRrUkZSNlFUZFVaM0EyZGt4clFucDFkMFJmTm5KZmQyaFFkbXRxVWtnMVQwVllaV0pIT0hSblFuTk5lbmRRVWtacFEyRm5OMVpNVVc1Q1QweGpXbTFCUWpKbFdWQnROVEp5U25SRU1sZFBZa1YwVDJFeVVVTlFZbU5SV21WUE9Yb1NGemhuUlZwaE5GOTVSM05YYm0xMGExQTBTaTB3ZDBFMEdpSkJTRTR3UlRkSVpIRnlkVkJCUlZCS1VrbFJUVkUzY0daNmVYbHdMVTQwU0ZoMzpiNzFhMTFhMA",
-      "title": "Director of Marketing \u2014 Higher Ed Engagement",
-      "company": "Uwill",
-      "location": "Natick, Massachusetts",
-      "is_remote": false,
-      "date_posted": "2026-12-08T00:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://www.jobleads.com/us/job/director-of-marketing-higher-ed-engagement--natick--ed35f982a7e1b192717912916b1278a07",
-      "description_snippet": "Uwill, based in Natick, MA, seeks a Director of Marketing to lead customer engagement and education-focused marketing initiatives, in-office or hybrid. You will shape scalable plans to increase studen",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTNxo5cUUj5nAyvfW5WDDuXPBeXY_YUMt9W-xW&s=0"
-    },
-    {
-      "id": "cnQzTEEwendpVnl0VlJBZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbk5hWlZNMWFYVTFhVXBoVFMweFkwaHNiVFpZWWtJdFFrVTRNRzVHTFVwVlVVUk1Ta3BrUldWQ2JFOWxYemxqYTNocmNrZDBSWFU1TVY5RFlqUmZXRmw2ZFUxdU4yWmpPREl6T1VkSVIySTFWRlY1WlhoRlJsZ3hVa1JoY1cwMVpsWndibnBaTVZoT1dVSk9aV2N4Y1VKWFMyVjBOMkpFWm5OVlpWUlNXSEpxTUVzM09Wa1NGemhuUlZwaE5GOTVSM05YYm0xMGExQTBTaTB3ZDBFMEdpSkJTRTR3UlRkR1ZGcDJUR2hhV2kxZlRFTkRUMVI0Ynpac2RucGthMEpFU0VOMzo1ZGM5MTRkMA",
-      "title": "Director of Student Engagement & Wellness Marketing",
-      "company": "Uwill, Inc.",
-      "location": "Natick, Massachusetts",
-      "is_remote": false,
-      "date_posted": "2026-12-08T00:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://www.jobleads.com/us/job/director-of-student-engagement-wellness-marketing--natick--e9732fe1552b97f13e0b7e94dd4b9e9fb",
-      "description_snippet": "Uwill is seeking a full-time Director, Marketing in Natick, Massachusetts, to lead hands-on customer marketing and engagement across higher education and K\u201312 schools.\n\nWorking under the Vice Presiden",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTNxo5cUUj5nAyvfW5WDDuXPBeXY_YUMt9W-xW&s=0"
-    },
-    {
-      "id": "UnpnVnhLZDZuekJDekRvYkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamx0Y214NVF5MU5TVlZwTms1YVdHNXNVSFp3U0Vwd1NETTVNMHB6VkdOWmFVZHNiMlZZVFd0Mk5IWlNRMEUwWW5wNk4yVjNPSFZIVTNCcGJuSTViM0ZFVDNsellXeGlRMU5aTlRZMmFXRnpUWGhJTnpKblFra3RUbEpyTVVRNGNqVXlaWE4yVFRGZmJHOW1aa3BGWkZNd1QyOTRWMXB4T1dKVmRWZElTbVl4VkcxQ2Nub1NGeTEzUlZwaE9TMVhUR042V1RWT2IxQTNiMlV0TmxGakdpSkJTRTR3UlRkR2JuQXpNMU5NZEVsRlIxVkxSMkpHVW1SWlRtbDJUM2RmY1ZoQjpkMmFkMGQzOA",
-      "title": "Brand Strategy VP: Shape Health & Wellness Brands",
-      "company": "Fingerpaint Marketing, Inc.",
-      "location": "None, New Jersey",
-      "is_remote": false,
-      "date_posted": "2026-12-08T00:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://www.jobleads.com/us/job/brand-strategy-vp-shape-health-wellness-brands--new-jersey--eec81ad8b4e56dea15beb10f138e0ad9c",
-      "description_snippet": "Fingerpaint Marketing, Inc. in New Jersey seeks a senior brand strategist to elevate client brands with insight-driven strategy and cross-functional leadership across channels.\n\nYou will lead new busi",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaX-KXoZGCQPu5TcKBVzTj8Lo2i-9tisnhXTfD&s=0"
+      "apply_link": "https://www.jobleads.com/us/job/vp-healthcare-brand-omnichannel-experience-strategy--summit--e91acb3bcc9efff95a14f1efe8691636f",
+      "description_snippet": "Propeller, a healthcare marketing agency headquartered in Summit, New Jersey, is seeking a Vice President of Experience Strategy. The senior, client-facing leader will connect brand strategy, human in",
+      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jobleads.com&size=128"
     }
   ]
 }
