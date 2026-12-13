@@ -1,42 +1,114 @@
 {
-  "last_updated": "2026-12-12T12:03:45.987008+00:00",
-  "job_count": 3,
+  "last_updated": "2026-12-13T02:30:24.330938+00:00",
+  "job_count": 9,
   "jobs": [
     {
-      "id": "R0V0Qzd2X0dmeVpkbkFXbUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZazFTYTBzMFpUVjBTWEYyVmsxcmVWZDBNREpCTkVSWGVtSklVVWRhVXpSMVJHeFhRMjFtY2trd1dESjVkMnh3Wm1scUxXdEpZa3BXWTBkNWFtWm5MWHAxUWpGRGNFSmllbDgzZVdGWFFqZEhOa3RTZUZSZlozWmtWMWs1VjBwM1RqQlJjSE13YnkxZll6QTRjbmMyV0ZGbmNrRk1TR3cyV1ZKa1ZpMVRhM0V3VVZoT01FTVNGME5VWjJSaExYVkJRbVo1YUhCMFVWQnROR0ZpTkZFNEdpSkJTRTR3UlRkR2NGaG5jMWhCYkV0NmJtMTFRV2hNV2w4dFNsUTFNMVpLTldaUjo1N2Q3YjIyZA",
+      "id": "OEFCc3BvaGpydXpJQWFEN0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZaTFpYUVkWFgzWkJaMWRpWDJWR1VreEJOa3hvYjAxWlZFVjJNMmRhVlhZNWNUUlVTbHB6VXkxSGQyWjNaVGxITUZsRldWTkhkVmh6TFhGeVZFeFNiMEZMZVd0YVNFTnJaVEJ1WkZCeGVHeENOR05sVTFkaWFGOXdkbmRZZDFwUlZFOHlNMnBXV1VOa2FYRkpjREJZUzNCTGREYzVTRUZNUjNoVVRYRlpXWEl0VmpCeVdYQVNGMFJuVFdWaE5FeFdSa3hMVWpRdFJWQnlUVU5NTWxGakdpSkJTRTR3UlRkRlFsaHZUVUZWZUZSbFIzaDJWMmh5TWtZd1NubzVhRU00YUZwMzo4NThjYjEwZg",
+      "title": "Sr. Director, Product Management \u2013 Women's Health, Pregnancy and Fertility",
+      "company": "Labcorp",
+      "location": "Boston, Massachusetts",
+      "is_remote": false,
+      "date_posted": "2026-12-12T10:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://www.linkedin.com/jobs/view/sr-director-product-management-%E2%80%93-women-s-health-pregnancy-and-fertility-at-labcorp-4501598825",
+      "description_snippet": "Labcorp is seeking a Sr. Director, Product Management \u2013 Women's Health, Pregnancy and Fertility to join our team.\n\nResponsibilities\n\nScope & Impact\n\nOwns strategy and lifecycle performance for a multi",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGZuqzsaQMDiydid0lFXvchXFw7Ji4S156REAr&s=0"
+    },
+    {
+      "id": "R0V0Qzd2X0dmeVpkbkFXbUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVFJ3UkhGdU5HSnZNM293TlZod2ExZEJMVkJTZGtoUmRVMUhPVzh5WjA0eVFYcHdRbEJEV2twb1lVaG1VMmh1UlZoR1dsaFdWVlZxZG1WQlVGRkdaazB5WVdaT1kwRjFXVWR5ZGpSVUxUUkNOREJSTTJaa1VGTkZlWE0yVGtoamIydDFVeloyT0dKNVMyUTVXRTAwYVdGM2JsTmxSMGRNTnpoc1kxTmlXa2N3VjNsMGNrd1NGMFJuVFdWaE5FeFdSa3hMVWpRdFJWQnlUVU5NTWxGakdpSkJTRTR3UlRkRlRpMUtWbFZHVkVsc1dqTmtSR05KY0VOYVZtcDBRbVEwVkUxMzo1N2Q3YjIyZA",
       "title": "VA Women\u2019s Health Strategy & Quality Improvement Lead",
       "company": "Prometheus Federal Services",
       "location": "New York, New York",
       "is_remote": false,
-      "date_posted": "2026-12-11T18:00:00.000Z",
+      "date_posted": "2026-12-12T00:00:00.000Z",
       "salary": "",
       "apply_link": "https://talents.vaia.com/companies/prometheus-federal-services/new-york/va-womens-health-strategy-quality-improvement-lead-279796767/",
       "description_snippet": "Prometheus Federal Services (PFS) seeks a VA Subject Matter Expert to serve as Team Lead for Veterans Health Administration evaluations and quality improvement work. The role brings executive healthca",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShFhPZ1hEURkrvwazacxbxiYtSxOMi-6LzTF2Q&s=0"
     },
     {
-      "id": "SXhuYnVCM1BuMlBYXzZjVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbUkzZDFKaVJEbHljelJIVEcwNVkwWXlhRkYyZG5WaVpWQjVWa3B2Y1hsUVYzRjJkRlpFYlZWNVJtMHlORFJQZDFReFNYcGxOelV5T1U1TFprdFVSRVl5VHpsS2IzSXdkVVJQYUdWSFUycDNNVUl5VXpkZlRuQmhabEZ5YzFaMFlqSXhZVFkxYTJWQ1prUTVjV3hrTUZwVFZuRlljekpMUm1Sd1pucFJPVU0xTTBKRVNta1NGME5VWjJSaExYVkJRbVo1YUhCMFVWQnROR0ZpTkZFNEdpSkJTRTR3UlRkR2FUSjFkMTloVUVWUE1reHhXVlJPVjFaNVRHbFpTRlpCZW5CbjozYmVmNjYxMA",
+      "id": "SXhuYnVCM1BuMlBYXzZjVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFp1WDBJNFpGRTRUMjVrYW5Fd1kxWjRUMGROTUVsNVpVdDJaSFl6WkZSUWJEVjZSSHBtYUhoQ1Z6UmZUV0ZCVVhOd2FISllSRk55VGxCeFpESmhZVTl4VEVkUFpVeDBhblprVm5GTGJtSlhZa1pPUkZRdE5rSTFhbHBuY0hoUVRIRkZXWFJaU2paTExURXpZMjR4WmpSUWVubDNTVFpyWTJnNFZtcHdTMHd4Y0ZvMVVFTVNGMFJuVFdWaE5FeFdSa3hMVWpRdFJWQnlUVU5NTWxGakdpSkJTRTR3UlRkSFdEbE9VekZvZGxJMGRVNTJWSFpMUkVsMVNISjNORzlEWVhobjozYmVmNjYxMA",
       "title": "Senior Embryologist",
       "company": "US Fertility",
       "location": "New York, New York",
       "is_remote": false,
-      "date_posted": "2026-12-11T18:00:00.000Z",
+      "date_posted": "2026-12-12T00:00:00.000Z",
       "salary": "",
       "apply_link": "https://jobs.inwomenshealth.com/companies/us-fertility/jobs/102722814-senior-embryologist",
       "description_snippet": "Job Details\nPosting Details\n\u2022 * Posted on December 11, 2026\n\u2022 Locations\nShowing 1 location\nRMALI NY Melville\n\n8 Corporate Center Dr\nSuite 101\nMelville, NY 11747, USA\n\nRMALI NY Melville\n\n8 Corporate Ce",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWVf8UeTTtlUlnLv6iSp3P8F2obNj7bpdWdK2o&s=0"
     },
     {
-      "id": "RXNrWlVDSGFwdk9aOXNmOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXak10WkRsdk9XUlphMVZEYWxoQ1MwZzVablJYVjNWVlNFdzVkbTFKUVc0emJHdE5lVXR0VEVsdldEWlZjMDF6T1VsSFVtWndWR1JJYW05UFdXdDJRbkkxVVcxdk56Qk9VVFZ1YzBSMlF6UmlRMHB4WTFOdmJWVlVRMHBGUmtFemNqWkJhMFV5UzAxNk1VaGZOVjl1VjJwMVRYQmlTRUp5ZUZWb2MzVjZhazgxZEdjeU5HSVNGMFI2WjJSaE9VZG1RelJQZWpRdFJWQTBZekpMTUZFd0dpSkJTRTR3UlRkSU16ZGlkalZYU1ZwbmFFUnZibDlmUTJORmQwczFVamt5ZGkxbjpjMDg5YWYzMw",
+      "id": "SjVyOC12bzBONTRXbGFCLUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbGRUUTNodVJEUlBTelZMZDE4eE4xZDFSemhpVjI1dVpqUmFaVkZQWlZjd2NHdEtjVTFDWTBzeVJraENjVXhFUVUxcVJHTktlbmRNV0dKcWJtNUdPQzFzVkZadWJHNURRVUZXTVRVd1JqSjNlbk50TTNNM1JVZ3lPVFJxWVZsWU9XUnRlREpuUkVkUlNWWjBOa0ozUTNCblNXbzBNR0Z0UjNJdE9VY3hXVU5VVldKblNHUVNGMFZuVFdWaE9GaGFSMjlITTNKMVJWQnpUVzB5TkVGekdpSkJTRTR3UlRkSExVVm1jbWhUVGpOVVJIaFhUMFY2YjNvMVJEQnBYMGN0UjJGQjpiNTQ1ZjdlZA",
+      "title": "Women's Health OB/GYN Generalist - MedStar Georgetown University Hospital",
+      "company": "MedStar Health",
+      "location": "Washington, District of Columbia",
+      "is_remote": false,
+      "date_posted": "2026-12-12T00:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://www.healthecareers.com/job/womens-health-ob-gyn-generalist-medstar-georgetown-university-hospital/13681232",
+      "description_snippet": "Women's Health / OBGYN Full-Scope Generalist Opportunity - MedStar Georgetown University Hospital\n\nMedStar Health is focused on the well-being of women at all ages to ensure our patients receive the c",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7DCwAC5az475Fr3H6wY136u3wOUp80ESVizt6&s=0"
+    },
+    {
+      "id": "OW51d2ZMMEJyRlU4bWVoa0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVkZwTkdNMk9HbERRbU52UVMwMFoyNWlhMk16ZWsxVGFHNXNXbE5XZW1WNlltMWpXVEpLZERWUFZtRkxVWFJYYWxGdFZUWkhia3hqVUhjMU5sTTFaazFZVGt4WGJtZGxWbEZHUlRGVk9GSTNOVEozU0ZsWVJWbEdjMlJCZHpsWmRIbDZPRmc0Y21oMFVHbGhWRjlLVVhOa1JIWlpZWGx5Ym5wWGJYZGFablJxYjJkWmRXSVNGMFZuVFdWaE9GaGFSMjlITTNKMVJWQnpUVzB5TkVGekdpSkJTRTR3UlRkSVpGbDBORlpUYjFGNlZHRlNjbkk1Um5Od1prc3haM1JwTkZoMzo4NThjYjEwZg",
+      "title": "Sr. Director, Product Management \u2013 Women's Health, Pregnancy and Fertility",
+      "company": "Labcorp",
+      "location": "Durham, North Carolina",
+      "is_remote": false,
+      "date_posted": "2026-12-12T00:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://zh-careers.labcorp.com/sr-director-product-management-womens-health-pregnancy-and-fertility/job/2643947",
+      "description_snippet": "Sr. Director, Product Management \u2013 Women's Health, Pregnancy and Fertility\n\nLabcorp is seeking a Sr. Director, Product Management \u2013 Women's Health, Pregnancy and Fertility to join our team.\n\nResponsib",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv_LEwoYeNodjHHom4MkxpTJ-Dgf7ZsVE1NrWj&s=0"
+    },
+    {
+      "id": "RXNrWlVDSGFwdk9aOXNmOUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVU5CWlUxRGJYbEJXV3RrUVZkV1VYSnBiMFZ4VlhRMlptcFNjRk5pY21kWFFrRjRWVU4xVFRSSGNubFpjMlkwZG5wcE9GaElTalpxTlhKSFRHcERRMGxFZUZaRFNtZDJYMU0zUXpSUmNqTTRaMWRWZEZaNVlYSndhVGh5ZG5wbFJYWklUVmt4YzJJeWVEWjVTMHB1V1Y5UmJEUjJVV2MxUjFOMWNqUk5VVlpQVjFaMFgySVNGMFpuVFdWaFgyMDNTa2xYUnpRdFJWQnpaV0Z1ZVZGakdpSkJTRTR3UlRkSGFUQjVUMTkwYXpodE1VSlhMWEExYVdScVJVeE1VVzFWZERaMzpjMDg5YWYzMw",
       "title": "Clinical Director",
       "company": "Health Marketing",
       "location": "Bridgewater, Massachusetts",
       "is_remote": false,
-      "date_posted": "2026-12-11T18:00:00.000Z",
+      "date_posted": "2026-12-12T00:00:00.000Z",
       "salary": "",
       "apply_link": "https://www.linkedin.com/jobs/view/clinical-director-at-health-marketing-4500194246",
       "description_snippet": "sought to oversee full-spectrum healthcare delivery in correctional settings, with a focus on measurable improvements in patient outcomes, treatment quality, and long-term health stability. You\u2019ll sha",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0lxkjxbu-PL9jkLGxHsbMG3qz5Yu-IjdC-scQ&s=0"
+    },
+    {
+      "id": "cE1hNE55Y0tRYkoxX2owX0FBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxZUzFEYVdkeFZUUk5WVGRHUVUxQ1ltSm5UWEpxY2t4WFZuRTVjRU5QWVc1dlluSjFkMFp6UzJFMGJuVjZNVFJQTkV4UWVrcEVXRE53U1ZSS05FazBTbFJCZVhadE9Vd3lZVnBXTjNaR00xUjVkamxhTkRVdFRuVmtiblZGYzJJd09GY3hNemx2Y1RSbVgwUndia2RoVldoc09FMDFWVW8xVUd0dFUzcGplVzltY1ZGNFR5MFNGa2gzVFdWaE5uWnhSelF5T0dwMVRWQTFOMGMzVlVFYUlrRklUakJGTjBkRWJHcDJRVlpPYWpJM1FXdFJkM0l6T0RjMFVrbFFTRXBJVW1jOjhmNjg5Y2Jl",
+      "title": "Manager, Enterprise Strategy, Health Care Delivery (HCD)",
+      "company": "CVS Health",
+      "location": "New York, New York",
+      "is_remote": false,
+      "date_posted": "2026-12-12T00:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://jobs.cvshealth.com/us/en/job/R1111529/Manager-Enterprise-Strategy-Health-Care-Delivery-HCD",
+      "description_snippet": "We\u2019re building a world of health around every individual \u2014 shaping a more connected, convenient and compassionate health experience. At CVS Health\u00ae, you\u2019ll be surrounded by passionate colleagues who c",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQudUQ7bAJjtUW_FO_Jjs6PIFXc_7l7lfcD4fbb&s=0"
+    },
+    {
+      "id": "MGE2OFp2OFpNM1dmSDFJUUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa2RyVlhKSFZIaDBNSEJOVEdkUU4xaEVRa2N4U25sbmFGZEhUSHBXZURGdFlWTmtXWEY1UzNGdU5rVlFRekJTTFcxTU5ETXlOMlJsYjBWVmRXaHliRGM0YlhwdFdHNVBiRmRFYjNaZmJtSjZOVFJrUzBOd01EaFRhMmsxZGpkd2RFRkhXRzg0VlVsd01WSkhOVlJSVEY5aWQwWlRkMjA1Wkd0bk9ETkRSVUpxU1d0Sk5HSVNGMDEzVFdWaE5sQnlUSEV6VkRWUFZWQjFORFprTmxGckdpSkJTRTR3UlRkR1kwTmtkVnBwU0V4RU5XTjZlRjlZUm1kRlJXSkdaWGRNUWpsMzoyZjNjZTBjZQ",
+      "title": "Wound Care Nurse",
+      "company": "Health Marketing",
+      "location": "Clinton, Maryland",
+      "is_remote": false,
+      "date_posted": "2026-12-12T00:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://www.linkedin.com/jobs/view/wound-care-nurse-at-health-marketing-4500187760",
+      "description_snippet": "Wound, Ostomy & Continence (WOC) Nurse providing specialized consultation and hands-on nursing care for patients with ostomies, fistulas, draining and pressure wounds, and incontinence. This role focu",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0lxkjxbu-PL9jkLGxHsbMG3qz5Yu-IjdC-scQ&s=0"
+    },
+    {
+      "id": "SG5WYURHNHpQUVFieWVkMUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV3hIUnpKMmNrOURjbDlvVFY4MWVYVjFObkpVZERKSlFXcElTVWsyUW1sVVYzUm1WbGR5VmtwaFFYQXRhMGt4VG1jeVduZERVWGczYlVrd1FqQnFRV3RKYVhwNmJXZHpURFIyUzBJM1YxUlRWRGhHZVhab1JGVnBjVzR5V2xSc2RtdENTR2hIWDFKbVFYVm9jemc0T0d4U04yTnpaRGRCTlV0YU4zTkJaWFpuYjBSamFHTVNGMDEzVFdWaE5sQnlUSEV6VkRWUFZWQjFORFprTmxGckdpSkJTRTR3UlRkRmFsUXpWM055U2xkTlNHSm5TVUptVHpWeFJGRmtNbmQwTXpKMzo3NmMyODYwMg",
+      "title": "Scientific Director, Medical Communications",
+      "company": "PRECISIONeffect",
+      "location": "None, None",
+      "is_remote": false,
+      "date_posted": "2026-12-12T00:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://jobgether.com/offer/6b1c176a01fb81cd014ed0f9-scientific-director-medical-communications",
+      "description_snippet": "This is a fully remote job, the offer is available from: United States\nThe Scientific Director (SD) leads the strategic direction and execution of scientific content across client engagements, ensurin",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs_2wHWetVG4powGbQIBiYUdx6dzPa7Eu6OuOA&s=0"
     }
   ]
 }
