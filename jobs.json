@@ -1,18 +1,54 @@
 {
-  "last_updated": "2026-12-15T16:21:40.220416+00:00",
-  "job_count": 1,
+  "last_updated": "2026-12-16T04:55:36.291976+00:00",
+  "job_count": 4,
   "jobs": [
     {
-      "id": "aU9nYjV2UmZsdzdCa1lEMEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZblkzZUc1cVlqVlRSblZ4VDBkcWRWaFFkRXBDWHpRME5HeEdhR2MzTFVSdU1uZHpkbGhWZGtGM1pETlBPSGgxUjBOdlZtUlhOa05UYURWbWExWmhOVk5xT1RKUk9GbElTbDlLVkc1M2VYcHdNR0ZhWkZSNGQxazVNbTVtYzB4NlZHOU1ja1J1UVdKQldHbFBlVXROTVRGVFNVWXdWSGx1YjE4dE4zZHVXVFowTFZWaVQzTVNGemt5WjJoaExXMTVRazFIZW5GMGMxQXhZamN5YlVGWkdpSkJTRTR3UlRkRldYaEhaMDh5YzJKNlVIWnRjMjFWVUd0UFR6TnlNVXRvU1U1MzpiNzVmNDZlNw",
-      "title": "Healthcare Solutions Regional Marketing Americas",
-      "company": "Dupont",
-      "location": "Wilmington, Delaware",
-      "is_remote": false,
-      "date_posted": "2026-12-15T00:00:00.000Z",
+      "id": "aG5lRFJET25QN0Rtb1dBREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmRuV0hkeloyOWxibkpmWmprd1pHOVBXbFpJTmkxa2JVOUNZbmwxWVdsUFUySkJXRGxoYkdseWJXWXlZalYzYjFkRFRERXhWRzUyTldsT2EzWlphbXhSYWpaWllWVXhhVWxKTUVGVmVWRXdkMU5IUW5kdVIyaFdjblJVWjBJdFJGbGFjemt5WkVGMVVqSnlRalZXVjJoTFYyNUJkbmRVU3pCNWNEQTVXRlptWTFkMGIwb1NGM1JvYTJsaFgybFZSVmt5VUhoak9GQm5kVEpOYzBFNEdpSkJTRTR3UlRkR2RYb3dMVE0yUldoSWNIWkdjVUZ2ZDFCdlMwWndRa3BzUTNOMzpkMTBiZTU5NQ",
+      "title": "Femtech Insider Ltd. is hiring : Remote Director : Content & Social Strategy in Mi",
+      "company": "Femtech Insider Ltd.",
+      "location": "Remote",
+      "is_remote": true,
+      "date_posted": "2026-12-15T23:00:00.000Z",
       "salary": "",
-      "apply_link": "https://careers.dupont.com/nl/nl/job/251143W/Healthcare-Solutions-Regional-Marketing-Americas",
-      "description_snippet": "Ons doel is om de wereld beter te maken met essenti\u00eble innovaties. Wij werken aan dingen die ertoe doen! Bij DuPont werken we aan dingen die ertoe doen, of het nu gaat om het leveren van schoon water ",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq4_n4qJ3G8rI7ZaKerzwseMrBGxRpNx0PXb1f&s=0"
+      "apply_link": "https://www.recruit.net/job/femtech-insider-ltd-is-director-jobs/6EF3E59E853EF9A1",
+      "description_snippet": "A leading parenting products company in Miami is looking for a Director of Content & Social Media.This role is responsible for defining and leading the brand's voice across digital platforms, crafting",
+      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://recruit.net&size=128"
+    },
+    {
+      "id": "aG5lRFJET25QN0Rtb1dBREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWE4zVGxaU1MwRjJkbXQ1VERkelZFUXlVMlU0WXpaWFdqVXpjM1ZJWkU1cVpUWTJRVFUwYUdSaGJFdFpaVFZ0VEd3MlYzaEdjMUF5TUMwdFJIcDZXRVZvYUZGeGN6bExORE0wVm1wek5WWTNUSFZ3VTFGWmVWTjJjblI2UzNJNVVtRktXWEIxU21WR1dIcERSVll6Ulc5UFEyaFpVMFZtWlV0cGFGSnJaWHBHTm5aVGRtY1NGM2hTYTJsaE5WTm5UWFJmVnpWT2IxQjZZbDlVTmxGRkdpSkJTRTR3UlRkSU5EWmZVa2hJVmpaYVJtNXBabVJpYUZWRVh6WkZlRWxJVFhSQjpkMTBiZTU5NQ",
+      "title": "Femtech Insider Ltd. is hiring : Remote Director : Content & Social Strategy in Mi",
+      "company": "Femtech Insider Ltd.",
+      "location": "Remote",
+      "is_remote": true,
+      "date_posted": "2026-12-15T23:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://www.recruit.net/job/femtech-insider-ltd-is-director-jobs/6EF3E59E853EF9A1",
+      "description_snippet": "A leading parenting products company in Miami is looking for a Director of Content & Social Media.This role is responsible for defining and leading the brand's voice across digital platforms, crafting",
+      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://recruit.net&size=128"
+    },
+    {
+      "id": "dVZGdVBvVEFYdzY0X3NJekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZUzFhU2t3dGNWRlBaRVJJYWxCZk0ySjNhVzFoVG1sSFJGUnJTSHAzVFRaYVFsWkdiWEJsYTJGZlRHRnBRa2xLY0Mwek1YUmFWMlExVDJabFowWTFTMUF5WmtkdFNFcEVZamRpVWpjdExVWTVhR28zYkZWWWR6ZzFiVkZEYzFoQ2NtaDJWVTV6VmpGblJWcGxWMXBGVUVneVNrZE1VMDl3U21GTmNtODNYMTh3UVd4WVltc1NGMlpTYTJsaE4wTk9SMGxoTUhGMGMxQXpXakowZFZGakdpSkJTRTR3UlRkR2NWTmtNVmRCU2pSR05VTnZNazVwU2sxUE1rSnZOMmhWYjJsMzowZTA5OGUxNQ",
+      "title": "Women\u2019s Health Nurse Practitioner \u2013 Annapolis, MD",
+      "company": "Privia Health",
+      "location": "Shady Side, Maryland",
+      "is_remote": false,
+      "date_posted": "2026-12-15T05:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://jobs.womenforhire.com/job/usa/shady-side-md/women-s-health-nurse-practitioner-annapolis-md-939683/",
+      "description_snippet": "Women Ob/Gyn is seeking a Nurse Practitioner to join our well-established, physician-owned practice in Annapolis, Maryland.\n\nOur patient-centered private practice offers comprehensive obstetric and gy",
+      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jobs.womenforhire.com&size=128"
+    },
+    {
+      "id": "dFlYRThHWGVOWUlhZzlWa0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZamROY0ZSa1puRlVYMjQ1UTBGT2NERlVVMVZJU0RoTE1qSTFlSGhsVEd4blVFSk5kRWxVWlhKallrZHJTMFY2YWs1RmRUVnhjVEZxV1dwR1JHVndZbFpYZDNoU2VESllkM2hwVERGME1GRk5WVFJrVGtoTGVHZzNhMU5PVHpKTVpra3RUVXRwUjBFM1R6QlViMGMzZFZKYVJFTlJSRmx3V0ZOd1gxUm9NbFpNVVc1eE1HZ1NGMlpTYTJsaE4wTk9SMGxoTUhGMGMxQXpXakowZFZGakdpSkJTRTR3UlRkRlIyaDVSRWxVZFhCeE0waFBkMVIzWVdGdFQwUTBhV1p4ZUVabjpjZTRjYjFhNQ",
+      "title": "Remote Women\u2019s Health NP \u2014 Telemedicine Clinician",
+      "company": "Allara",
+      "location": "Remote",
+      "is_remote": true,
+      "date_posted": "2026-12-15T00:00:00.000Z",
+      "salary": "$120,000 - $130,000 (YEAR)",
+      "apply_link": "https://www.jobleads.com/us/job/remote-women-s-health-np-telemedicine-clinician--district-of-columbia--ec2794a28e8008ecedb1ff2bb53c63859",
+      "description_snippet": "Allara is hiring board-certified Nurse Practitioners to deliver exceptional women\u2019s health care via telehealth across the United States. You will assess patients, create individualized treatment plans",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf6AMGO_jxPw-AcWdWVpSTlJySVXf44hFhT7pl&s=0"
     }
   ]
 }
