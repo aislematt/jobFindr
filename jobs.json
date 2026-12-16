@@ -1,54 +1,66 @@
 {
-  "last_updated": "2026-12-16T04:55:36.291976+00:00",
-  "job_count": 4,
+  "last_updated": "2026-12-16T10:02:43.810057+00:00",
+  "job_count": 5,
   "jobs": [
     {
-      "id": "aG5lRFJET25QN0Rtb1dBREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmRuV0hkeloyOWxibkpmWmprd1pHOVBXbFpJTmkxa2JVOUNZbmwxWVdsUFUySkJXRGxoYkdseWJXWXlZalYzYjFkRFRERXhWRzUyTldsT2EzWlphbXhSYWpaWllWVXhhVWxKTUVGVmVWRXdkMU5IUW5kdVIyaFdjblJVWjBJdFJGbGFjemt5WkVGMVVqSnlRalZXVjJoTFYyNUJkbmRVU3pCNWNEQTVXRlptWTFkMGIwb1NGM1JvYTJsaFgybFZSVmt5VUhoak9GQm5kVEpOYzBFNEdpSkJTRTR3UlRkR2RYb3dMVE0yUldoSWNIWkdjVUZ2ZDFCdlMwWndRa3BzUTNOMzpkMTBiZTU5NQ",
-      "title": "Femtech Insider Ltd. is hiring : Remote Director : Content & Social Strategy in Mi",
-      "company": "Femtech Insider Ltd.",
-      "location": "Remote",
-      "is_remote": true,
-      "date_posted": "2026-12-15T23:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://www.recruit.net/job/femtech-insider-ltd-is-director-jobs/6EF3E59E853EF9A1",
-      "description_snippet": "A leading parenting products company in Miami is looking for a Director of Content & Social Media.This role is responsible for defining and leading the brand's voice across digital platforms, crafting",
-      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://recruit.net&size=128"
-    },
-    {
-      "id": "aG5lRFJET25QN0Rtb1dBREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWE4zVGxaU1MwRjJkbXQ1VERkelZFUXlVMlU0WXpaWFdqVXpjM1ZJWkU1cVpUWTJRVFUwYUdSaGJFdFpaVFZ0VEd3MlYzaEdjMUF5TUMwdFJIcDZXRVZvYUZGeGN6bExORE0wVm1wek5WWTNUSFZ3VTFGWmVWTjJjblI2UzNJNVVtRktXWEIxU21WR1dIcERSVll6Ulc5UFEyaFpVMFZtWlV0cGFGSnJaWHBHTm5aVGRtY1NGM2hTYTJsaE5WTm5UWFJmVnpWT2IxQjZZbDlVTmxGRkdpSkJTRTR3UlRkSU5EWmZVa2hJVmpaYVJtNXBabVJpYUZWRVh6WkZlRWxJVFhSQjpkMTBiZTU5NQ",
-      "title": "Femtech Insider Ltd. is hiring : Remote Director : Content & Social Strategy in Mi",
-      "company": "Femtech Insider Ltd.",
-      "location": "Remote",
-      "is_remote": true,
-      "date_posted": "2026-12-15T23:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://www.recruit.net/job/femtech-insider-ltd-is-director-jobs/6EF3E59E853EF9A1",
-      "description_snippet": "A leading parenting products company in Miami is looking for a Director of Content & Social Media.This role is responsible for defining and leading the brand's voice across digital platforms, crafting",
-      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://recruit.net&size=128"
-    },
-    {
-      "id": "dVZGdVBvVEFYdzY0X3NJekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZUzFhU2t3dGNWRlBaRVJJYWxCZk0ySjNhVzFoVG1sSFJGUnJTSHAzVFRaYVFsWkdiWEJsYTJGZlRHRnBRa2xLY0Mwek1YUmFWMlExVDJabFowWTFTMUF5WmtkdFNFcEVZamRpVWpjdExVWTVhR28zYkZWWWR6ZzFiVkZEYzFoQ2NtaDJWVTV6VmpGblJWcGxWMXBGVUVneVNrZE1VMDl3U21GTmNtODNYMTh3UVd4WVltc1NGMlpTYTJsaE4wTk9SMGxoTUhGMGMxQXpXakowZFZGakdpSkJTRTR3UlRkR2NWTmtNVmRCU2pSR05VTnZNazVwU2sxUE1rSnZOMmhWYjJsMzowZTA5OGUxNQ",
-      "title": "Women\u2019s Health Nurse Practitioner \u2013 Annapolis, MD",
-      "company": "Privia Health",
-      "location": "Shady Side, Maryland",
+      "id": "cFMzVG1SWXlDbjF4LTJOX0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbUkyTWkxeVZsZEphVnBHUm05R2JuTjZUbVpIUmxWU2NsaElSa3RpVW1nM2IzbE9TRmgxUTBrMU1UVlhSa1p2U0ZSU2MwOXJVbVkxZVZaU1VYWlJWVWRuVVhwUFEyWkliV3h0UWxWbloyOWpiMnB1V1RkTkxUWkVWamRKUkhFMWJGZHdPVzFrUjA1Zk1sZ3dNRXRwWlhGVVh6QnBjekZuWVdKZlkwdDNaMFZXYnpGR1lsb1NGMXBIUldsaE9FUnBURGczY0hCMFVWQndUWGxLZFZFd0dpSkJTRTR3UlRkSWJtcHhXa010UVU0NFNrVk9WbXRUVkVOek1FcFJOa3A1WlhaQjo5YjIzMDQxZg",
+      "title": "Women's Health Ultrasound Clinical Marketing Lead",
+      "company": "Mindray North America",
+      "location": "Mahwah, New Jersey",
       "is_remote": false,
-      "date_posted": "2026-12-15T05:00:00.000Z",
+      "date_posted": "2026-12-16T00:00:00.000Z",
+      "salary": "$90,000 - $130,000 (YEAR)",
+      "apply_link": "https://www.jobleads.com/us/job/women-s-health-ultrasound-clinical-marketing-lead--mahwah--e25b299528f9af3ebfdaf157a49fae6fd",
+      "description_snippet": "Mindray North America is seeking a Clinical Marketing Specialist to support its women's health ultrasound portfolio across North America, including the introduction of the Imagyn A20. The role connect",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtrSGLm8aUD_y-Y0Dl9dFrT-AZDe3mF6tE7kli&s=0"
+    },
+    {
+      "id": "aG5lRFJET25QN0Rtb1dBREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVVkyTjNoMlV6bHdPWGhPWjFKWFh6TjBVbkJWV214SVFXUXRNM2x3VDBOaGJrdFVjSGRTTkRGQ2FsOVlVR1ZpUXpOSWQyNVBURXByVEVkZk1IaFZWRkJyU3pGaU1EWTBjM05sTW1kSExWUkRSMGcxVUhka2FHOXpVRjl5VGtoWE5GcDZaa00zV1c5c1RFSlhXRmx2ZFc1eldUZzJjME5KYXpoeFJURnFVa2hIVldWQmJFOFNGM05YUldsaE5HSjNUazVmTUdwMVRWQnVPWHBwZFZGckdpSkJTRTR3UlRkSVRYVlVUak5ZYkRkQmVtUkhXSE0zY0Vkd1dHeDRPRVF4YjI1bjpkMTBiZTU5NQ",
+      "title": "Femtech Insider Ltd. is hiring : Remote Director : Content & Social Strategy in Mi",
+      "company": "Femtech Insider Ltd.",
+      "location": "Remote",
+      "is_remote": true,
+      "date_posted": "2026-12-16T00:00:00.000Z",
       "salary": "",
-      "apply_link": "https://jobs.womenforhire.com/job/usa/shady-side-md/women-s-health-nurse-practitioner-annapolis-md-939683/",
-      "description_snippet": "Women Ob/Gyn is seeking a Nurse Practitioner to join our well-established, physician-owned practice in Annapolis, Maryland.\n\nOur patient-centered private practice offers comprehensive obstetric and gy",
+      "apply_link": "https://www.recruit.net/job/femtech-insider-ltd-is-director-jobs/6EF3E59E853EF9A1",
+      "description_snippet": "A leading parenting products company in Miami is looking for a Director of Content & Social Media.This role is responsible for defining and leading the brand's voice across digital platforms, crafting",
+      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://recruit.net&size=128"
+    },
+    {
+      "id": "aG5lRFJET25QN0Rtb1dBREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbFJCTFdwZmJXRXlZVkZ6VkVGWVZVVTJRVU5NVkRKT1FUVTFkMWh0UTA5b2NFdHVVV3h1VVZock4yUlNZMDV5TFVkd2VscHJXVWwwTkVGcGJTMDVZVzlQV0Y4elFXRkRUMFY2U0hoaVZFaFlZVlpaVHpaTVRucFROV0Z6TFhSUFJGSk9VV0ZZTUdRdGNHbGhOVFpzTlUxUVQzSjVUelZoTFRSUE5sVktPRVE0VW5wbGR6VVNGM2RIUldsaE5WQjZUVFEzV2pGelVWQTRUSEZFYVVFNEdpSkJTRTR3UlRkSE9XOW5hMDlFYjJaRVF6WTRUMFEwTkZKRE1XaHJjelpCZGxwbjpkMTBiZTU5NQ",
+      "title": "Femtech Insider Ltd. is hiring : Remote Director : Content & Social Strategy in Mi",
+      "company": "Femtech Insider Ltd.",
+      "location": "Remote",
+      "is_remote": true,
+      "date_posted": "2026-12-16T00:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://www.recruit.net/job/femtech-insider-ltd-is-director-jobs/6EF3E59E853EF9A1",
+      "description_snippet": "A leading parenting products company in Miami is looking for a Director of Content & Social Media.This role is responsible for defining and leading the brand's voice across digital platforms, crafting",
+      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://recruit.net&size=128"
+    },
+    {
+      "id": "cFJPcWVtWU9QNXJlVlQxekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTkwT0ZweU9HaFNOVE5rTVVveFdubEZXbWMzVTNOSU1VTTVZalJ1VERSWFFqWktabFJFUWtSb05IcFpTRTFMWjJJMFdHZGhabkJrTFVWcVRVdEdhV2R0VUVsMGIwdDVhVU41UVhwNGVWVlRSbmxIUWtvelFXVktkMlJ1U0ZSR1MwUTJVelEyTjFsNFVYQXpXVXR3YkVwU1dGcFFSblpNYkdKb2JGcHVkRVY0V1hkaFZra1NGMlJIUldsaE9HSm5RMDkyVURGelVWQnVURk5uZVZGdkdpSkJTRTR3UlRkSWNUZGpabHBOVEZWSE5GcHlPWEV3UkhjemIycGZiRTB0U0ZkMzowODQ4MmZiMw",
+      "title": "Women's Health Nurse Practitioner",
+      "company": "Privia Health",
+      "location": "Mt Vernon, Virginia",
+      "is_remote": false,
+      "date_posted": "2026-12-15T00:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://jobs.womenforhire.com/job/usa/mount-vernon-va/women-s-health-nurse-practitioner-254033/",
+      "description_snippet": "We are currently looking for a part-time women\u2019s health nurse practitioner or physician assistant to join our private practice in Annandale, VA.\n\u2022 Outstanding opportunity to join our well-established ",
       "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jobs.womenforhire.com&size=128"
     },
     {
-      "id": "dFlYRThHWGVOWUlhZzlWa0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZamROY0ZSa1puRlVYMjQ1UTBGT2NERlVVMVZJU0RoTE1qSTFlSGhsVEd4blVFSk5kRWxVWlhKallrZHJTMFY2YWs1RmRUVnhjVEZxV1dwR1JHVndZbFpYZDNoU2VESllkM2hwVERGME1GRk5WVFJrVGtoTGVHZzNhMU5PVHpKTVpra3RUVXRwUjBFM1R6QlViMGMzZFZKYVJFTlJSRmx3V0ZOd1gxUm9NbFpNVVc1eE1HZ1NGMlpTYTJsaE4wTk9SMGxoTUhGMGMxQXpXakowZFZGakdpSkJTRTR3UlRkRlIyaDVSRWxVZFhCeE0waFBkMVIzWVdGdFQwUTBhV1p4ZUVabjpjZTRjYjFhNQ",
-      "title": "Remote Women\u2019s Health NP \u2014 Telemedicine Clinician",
-      "company": "Allara",
-      "location": "Remote",
-      "is_remote": true,
+      "id": "djY0OExrS2VnUXZfellKQUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXalpDYVY4NGVFRktYM0JmV1ZGdmExZFlaa0ZOUW1aNU56Qm9PRU5LWXpFdExVaERlRFZ3UVhoaGRYazVObVJYWVVGSldrVTVRVXBEZVZFNWNrRnlTRkZzTFhCZk9FbGtPVXB0WVZWMWVsSk9iVmRwUTJkUk1EWkRhemMzZG1sUE1uVkVaaTAwZVZSSVprbGpNbk5LWlRJeVdXYzNUV2RZV1VWcllubGFTVlF0ZDI0dGNVVVNGMjB5UldsaFh6Tm9UMHN6YkRKeWIxQnZOVXcxTmtGVkdpSkJTRTR3UlRkR2RHeGlVVEkwVGpOYWQydFpUVlpKVlhCcGMzbFRhWEJJU0RaMzowZDgwYmQwNw",
+      "title": "VP, Healthcare Client Strategy & Team Leadership",
+      "company": "Area 23",
+      "location": "New York, New York",
+      "is_remote": false,
       "date_posted": "2026-12-15T00:00:00.000Z",
-      "salary": "$120,000 - $130,000 (YEAR)",
-      "apply_link": "https://www.jobleads.com/us/job/remote-women-s-health-np-telemedicine-clinician--district-of-columbia--ec2794a28e8008ecedb1ff2bb53c63859",
-      "description_snippet": "Allara is hiring board-certified Nurse Practitioners to deliver exceptional women\u2019s health care via telehealth across the United States. You will assess patients, create individualized treatment plans",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf6AMGO_jxPw-AcWdWVpSTlJySVXf44hFhT7pl&s=0"
+      "salary": "$150,000 - $190,000 (YEAR)",
+      "apply_link": "https://www.jobleads.com/us/job/vp-healthcare-client-strategy-team-leadership--new-york--e8da4576bf155c4d17beb8ddcb5997d5c",
+      "description_snippet": "Area23 is seeking a VP, Management Director to lead client success through strategic partnerships, creative solutions, and strong relationships. You will guide multichannel work, budgets, and projects",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNsDoGQOn3BZWq-qG6yvKnKdsAAmrIEGQAEoYZ&s=0"
     }
   ]
 }
