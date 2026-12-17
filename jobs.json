@@ -1,9 +1,57 @@
 {
-  "last_updated": "2026-12-17T02:57:40.104076+00:00",
-  "job_count": 8,
+  "last_updated": "2026-12-17T17:01:26.707126+00:00",
+  "job_count": 6,
   "jobs": [
     {
-      "id": "djMwMjZNV2s3T0tGMFVWWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVE5HVG5acWMzTjJNa0ZEWm5NM2RrNXNTMGhmU2xCc1pVZExSVmxqY1dwZk16WkVZbkpuU1d4UFRVNXBZVVJ5ZDE5TmRGTk1kV1IxZFhORllUZzFSVzl2TnpCcFZWa3lTMWc0VDNWdmJWSnZWMHBrT1V4amIyd3pWM1JRUWpWTmNYUnRRM05YUldObmFVSjNUbWhIVHpCMWFrWjRjbkZ1V0daYU5GY3hRa1ZoVTNGSE9VZ1NGMnBGT0dwaFgxZzNURGw2TFRkZlZWQXlUVU5EYVZGUkdpSkJTRTR3UlRkRlJVRjBhR1pMUjJKSmEzZEhla1ZSVDFWVmNtOTROM2RhVVhWQjpjMTUxNDYxNQ",
+      "id": "RzFiRi1qX1haMVBmTWtnZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWFptWlZKRmQxVkpaSEZJYkY4M1FVRm9aV3hLVkU5UGFWZ3RkMFkyUzB3MU1YRkZNbk53TW5CMWRWWk5jMjFzWlU1b1MxaDFPSEl5Wm5KR1VqTmFNREF3VkhVdGRqUTNiMmRYUnpOQlVEbEZWR3RzTkRVMU1VRXhTbVExWkZoaFFtOXFaSEJHVFRkRGR6TllaSGhMWWpsRmNIaFlaRGx0Vm1nNE4xZHBPR1F3VUdWa1dqWVNGMGw0Vld0aFgwOW5UblJVVlhObFRWQTRUVzU2WjBGSkdpSkJTRTR3UlRkR1RHVktXR1ZGWm5aWGJVNHpaMjFGTW1aV2RuWXRVRmhpVkhaQjphZGVkNDlmOQ",
+      "title": "Registered Nurse - Women's Diagnostic Services - Per Diem",
+      "company": "RIVERVIEW MEDICAL CENTER",
+      "location": "Red Bank, New Jersey",
+      "is_remote": false,
+      "date_posted": "2026-12-17T00:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://jobs.hackensackmeridianhealth.org/job/borough-of-red-bank/registered-nurse-women-s-diagnostic-services-per-diem/19511/104703919744",
+      "description_snippet": "Our team members are the heart of what makes us better. At Hackensack Meridian\n\nHealth we help our patients live better, healthier lives \u2014 and we help one another to\n\nsucceed. With a culture rooted in",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoAW4mb0qn-av35cmVWlrxCpgT_B94k9f3lw_g&s=0"
+    },
+    {
+      "id": "cnc3MnFuZU4xTXpmWklsaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGxCYVhSMVp6VnJTR2hoU0dsM1gyMU9WRVpWYUhob0xXNU1la0l0U1V0alprd3lNVEZpT0dOaFZHUnRTMmhTY1VkTFNFOVFiMXBHTVU5RFFXOURUa2hyWW5kbFFVSmliSGgzWDFoWGEyaDZNbUZOU25Wa1kzTlNZa1poUlhvMVkyaFFWakZ6UmxKRmF6TkVaR05HVjBJeGRFeDNkVVpXVVU5WE1XUkdkRmw2V25NdGJFa1NGMGw0Vld0aFgwOW5UblJVVlhObFRWQTRUVzU2WjBGSkdpSkJTRTR3UlRkR09XSTVkMnQzVERGcFF6SmZVWGxRVjNCcFRXRmpWSFJVVUVkMzo5NTg4MTdmYQ",
+      "title": "Director, Product Management (Womens Health, Pregnancy and Fertility)",
+      "company": "Labcorp",
+      "location": "None, Massachusetts",
+      "is_remote": false,
+      "date_posted": "2026-12-17T00:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://www.recruit.net/job/director-product-management-women-health-jobs/6AE3F2106BC3165F",
+      "description_snippet": "Labcorp is a global leader in laboratory services, providing the insights and answers that help healthcare providers, patients, researchers, pharmaceutical companies and health systems make confident ",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6SP4egjxLIH8IVRLDJ3OUlZRgNAPfP6fb70vY&s=0"
+    },
+    {
+      "id": "dWRmVXZyVEt3ekNyQ1V4MEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVU15TFhwamFEY3pYMlY2V0hsVFVYZEdTbmN6T0hob1kzZHNTR1ZoVUdscE5rZFhjMnBoVkZjMWJXbHZjVTVWTkVaWlZVWnliekl0YW10UWMwZGFTME5oVUdWS2VIaExVbEZMU0hWU1JWTnZTMnhyYkRSVlZGTnRPV3RTT0dWd2N5MW1RVEpDYW1WcFlXdGlPRTVEYWpaU1pUWnZaMTkyYjBadFV5MVZZM0UyY0dVdE5Vd1NGMGw0Vld0aFgwOW5UblJVVlhObFRWQTRUVzU2WjBGSkdpSkJTRTR3UlRkSVNUQmtPRU5IVkVSMmQxSnhOM2hDU25KV01XbzFSM0Z5ZDNKQjo0M2I5ZTc1YQ",
+      "title": "Medical Assistant (FGP) - Manhattan, Center for Women's Health",
+      "company": "NYU Langone Health",
+      "location": "New York, New York",
+      "is_remote": false,
+      "date_posted": "2026-12-17T00:00:00.000Z",
+      "salary": "$61,693 - $61,693 (YEAR)",
+      "apply_link": "https://www.ziprecruiter.com/c/NYU-Langone-Health/Job/Medical-Assistant-(FGP)-Manhattan,-Center-for-Womens-Health/-in-New-York,NY?jid=452a6e85209edb62",
+      "description_snippet": "NYU Grossman School of Medicine is one of the nation's top-ranked medical schools. For 175 years, NYU Grossman School of Medicine has trained thousands of physicians and scientists who have helped to ",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsPMkxmQ-YeKNyXgBVPQEayTTgCfJUqXHjg9al&s=0"
+    },
+    {
+      "id": "RzFiRi1qX1haMVBmTWtnZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVTFCWW1KS1NqUkZielprV2tSblYwdGZTM0JYTFVaM1ZrRmZWa290ZWpaRE9FbFBZV1JmZEhocU4wdzBha2R6WW10MWJVMXZUeTFGZUZWeWFVVlZibVJUZEc1cFFUZHlSRkZRT0dSTmFqTlBSRVZmYm10SGVGZGtNaTE2TWtaT1ZVeFlibWRGVm01bE0yNUdibWhSUld4T1h6TnJiSE5ZZUdvMlFtVTBaMUI1Wld3MGIyUVNGMUJDVld0aExYcG1SbUZwWW5CMFVWQTVTM0Z1WjFGakdpSkJTRTR3UlRkSVIyeFpaMnRWUmxoalpuUk5Sbmd4UkZoTVYxTm9ZVVJ1YjFGMzphZGVkNDlmOQ",
+      "title": "Registered Nurse - Women's Diagnostic Services - Per Diem",
+      "company": "RIVERVIEW MEDICAL CENTER",
+      "location": "Red Bank, New Jersey",
+      "is_remote": false,
+      "date_posted": "2026-12-17T00:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://jobs.hackensackmeridianhealth.org/job/borough-of-red-bank/registered-nurse-women-s-diagnostic-services-per-diem/19511/104703919744",
+      "description_snippet": "Our team members are the heart of what makes us better. At Hackensack Meridian\n\nHealth we help our patients live better, healthier lives \u2014 and we help one another to\n\nsucceed. With a culture rooted in",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoAW4mb0qn-av35cmVWlrxCpgT_B94k9f3lw_g&s=0"
+    },
+    {
+      "id": "djMwMjZNV2s3T0tGMFVWWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa05SVDFsM1UwZEtRVXBHU2poQmJqZGphR0p0TTBwMFFrZFlSRkZhUVVac1ZYQkpVblJ0UWxVMFZqWmZXbU00V0VWb01VODNTV1p3VDNkV1YyazFkVzU1ZURKMVVITlNWWGhoVGpkVUxVNTViWGxOV1ZWcGNGSkJjalV4UTNNd1RWZFdjMUpLTkc1ak5YZGZNRUo1WkVwblNHSkRRelZSWlY5ck9YUTBVMUYwVW0weWQySVNGMVJDVld0aE9YWkhUaTFMUjJoMlkxQTJZazlFYVVGUkdpSkJTRTR3UlRkR1ZFNTRSVlo1ZFVKamFHeENiV1ZUUlRkeVFVZHpUbmR5U1RSbjpjMTUxNDYxNQ",
       "title": "Communications & Marketing Manager (School of Public Health-\tHealth Policy and Management)",
       "company": "The Johns Hopkins University",
       "location": "Baltimore, Maryland",
@@ -15,88 +63,16 @@
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiydTebxyFC99bX1ZXI8FDqhR7iQBhJKuSX7j6&s=0"
     },
     {
-      "id": "bmxqY3RWbElJRldrajZlZEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXamxLYzNWcmVESjFNbDlpUTJKUldsRlhiMEpzYTJVeVIyaFNNVkYxT1dKWWVGZDRXblo1VGtGVlVXMW5kM0ZmYUZJNGQwRm5aVk56V0hjdFpHNDFZVkZqZGxad2FUZ3lUV05vVkZWMFdsUXpRM2RFZVdSeFFVNXNTRUprWTA5MVRURndZWEJ1V1VaRWQzaG5aSE5pTm1SMFJGVnpVRlpVUzFZMWRVbFNSVVZCWHpGb09FVVNGMlpWT0dwaE5ubGpSM1JUUmpsMU9GQjNjbDl3TmtGakdpSkJTRTR3UlRkSGJTMU5Oa2h3T1hKSVEzZzVhVnBrUkROelVrMW1UV0V3U1Vsbjo2MDg5MTg4Mg",
-      "title": "Director, Digital Marketing",
-      "company": "RWJBarnabas Health",
-      "location": "West Orange, New Jersey",
-      "is_remote": false,
-      "date_posted": "2026-12-16T23:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://www.linkedin.com/jobs/view/director-digital-marketing-at-rwjbarnabas-health-4502311146",
-      "description_snippet": "Job Details\n\nReq #:0000272955 Category:Leadership Status:Full-Time Shift:Day Facility:RWJBarnabas Health Corporate Services Department:Digital Marketing Location:95 Old Short Hills Road, West Orange, ",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT12STQJXndhB3W9peU8o1b5ELiA3U15kL0YVj_&s=0"
-    },
-    {
-      "id": "amttWFJ1aFdZUlRSM0dsaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV0pNV21zeWNsVjJZbTAwZDJnMWRVeDNOR1ZZWkc1NWNscHNYMUJoZDB0dWJteFFVV0ZGYzBzNU5URmhPRmhoUm1aWVZuSlNRWE16YzIxUFgwVkpTRGxZZUhoVk5GUmFRVjlQYXpKS1VEazVaWFJDYTIwd1ptZG9TVU50VUhNMFpWTjJPRjk0V1dOWE5uTmZRbUpuYVd4VFIxYzVWV1JtY0ZGNU1FSTJhWGhWZGt4dmVUUVNGMVF3T0dwaE5qWmlTVjlYWlhaeU1GQm5XbmxSYlVGVkdpSkJTRTR3UlRkRmMycEVWRFIzY0hSWWVWVm5lSGN6Y0RkV2NIZFZWblZhZEVObjowZjI3ZTA4ZA",
+      "id": "amttWFJ1aFdZUlRSM0dsaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVGg0ZVdKR2FqZHlSV1k0VEVSVmFWSlhibHBhV20xeU5ITkNRek5oYkZWbVZXcFFhQzFLVld3NFlrVkdUbFZMUnpGNVFYUkVNMnAyV1hWU1dIa3pMVk0xYVZWT1FUazRiekJtVFRoMU5GSklibDh6VVhCelpUbDBRa2hXV1ZWNmRFVXlaeTFSTlZCZlNWbFdObTFrUzBRMlVDMUphVE5yZFRCbGVsaGpSVVpFZDBVMk5VWVNGMGw0Vld0aFgwOW5UblJVVlhObFRWQTRUVzU2WjBGSkdpSkJTRTR3UlRkSE4xZDNZV0Y1VGtSaFpHZHVTVjlmVW1ZMlh6SjBNVUZHVUVSMzowZjI3ZTA4ZA",
       "title": "Women's Health Nurse Practitioner- WHNP Spanish Speaking",
       "company": "Denis Development",
       "location": "Brooklyn, New York",
       "is_remote": false,
-      "date_posted": "2026-12-16T20:00:00.000Z",
+      "date_posted": "2026-12-16T21:00:00.000Z",
       "salary": "$187,000 - $198,000 (YEAR)",
       "apply_link": "https://www.indeed.com/viewjob?jk=57c2bdaf39ac1afb",
       "description_snippet": "Job Overview\n\nModern Brooklyn, multi-specialty medical center dedicated to providing compassionate, patient-centered care to Brooklyn and surrounding communities. As we continue to expand, we are seek",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF88qOaEURr5S0EJCSnbcR8ulrU2Rv6PH4QyAR&s=0"
-    },
-    {
-      "id": "dlZIc2FTR0NwUzF0dnktbEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa0pIZWtRdFZUQjVXR1JSVEU1RU1WaE9SRk01TW5wdFlXRlBSbWN3VjNoMFdtMUtabFJDVkZKQ1RVbGhlVFJvU1ZOcVZ6bFVhVzU0YTBaVWFuRjJaVkZITW5NMlpuaE1jREpIVFUxSExVMVZUM2s1WkZOVVozVkNVSHBKUm10cVdFUk1iM1pQYjBkbWQzWjNkemRyVkdoS1JsUjFkbEJ1VmpoWU9FbGFRMlZRUm04Mlprb1NGMWxWT0dwaFgzRlNRVFkzY21rdFoxQTFkRzE1YlVFNEdpSkJTRTR3UlRkR1ZETlBZVzlvYmxGWWFETjRTbFZvZFZsbGVGZFhZVFJZV1ZOUjoxYTY3MGQzNw",
-      "title": "Area Manager - 3319 Roanoke",
-      "company": "Onsite Women's Health",
-      "location": "Roanoke, Virginia",
-      "is_remote": false,
-      "date_posted": "2026-12-16T19:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://www.indeed.com/viewjob?jk=e0b04d644b580a0f",
-      "description_snippet": "See yourself here.\n\nOnsite Women's Health is on a mission to improve women's healthcare.\n\nIn partnership with forward-thinking providers across the country, Onsite Women's Health offers comprehensive ",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF88qOaEURr5S0EJCSnbcR8ulrU2Rv6PH4QyAR&s=0"
-    },
-    {
-      "id": "cnc3MnFuZU4xTXpmWklsaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVU5NYjFOa2NUTkZTbDgzVUhocFNFb3RVa3RSWWxGR2JYQjNURUowU2poSGRVTk1jbUpNUlRaSFZYaHhiRFp0VFZwaVRtaFRZWE5tVTFndE9VSmpjRVl6TUZjMWFWODBSVTVYVGxKUVMzZHZOMFpwUmpoSk4yY3pjRXRyUTJOa1kyOVdkRk16UXpsbk1ubHNTM2xZU1VGVFJIUkdOek5EY0hGVGNucFRibTVyYWxWWWIwSVNGMVF3T0dwaE5qWmlTVjlYWlhaeU1GQm5XbmxSYlVGVkdpSkJTRTR3UlRkRk9HMWtZbGwwUkhSb2QycHpiRVJmVG5sR1JHSlllRkJtV0dGQjo5NTg4MTdmYQ",
-      "title": "Director, Product Management (Womens Health, Pregnancy and Fertility)",
-      "company": "Labcorp",
-      "location": "None, Massachusetts",
-      "is_remote": false,
-      "date_posted": "2026-12-16T00:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://www.recruit.net/job/director-product-management-women-health-jobs/6AE3F2106BC3165F",
-      "description_snippet": "Labcorp is a global leader in laboratory services, providing the insights and answers that help healthcare providers, patients, researchers, pharmaceutical companies and health systems make confident ",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6SP4egjxLIH8IVRLDJ3OUlZRgNAPfP6fb70vY&s=0"
-    },
-    {
-      "id": "bjljMDhjYjRHSTJaTjl2Y0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXalJSU0VsRlZtOVFSMlZKY0ZOZmRsZExkaTFmUWtjM2MxTjJUV1U1TUhreE9HWm5lWEp6VkMwMk9FWTFNVkZmWHpoc1pGTTVSbFI0Y1RkeGJtSldWamRCUm5KT2RrSlBRbmhaWTNkUFJHa3lTVXB4TW5wMldHeHRTelF3Y2paQ1ZYUldhVVZmYlhWb2NXSnZWVWxKY2toTE4zTjZRVFp1U0VwMGVHbFVjalZtTlhoM2VIQVNGMnBGT0dwaFgxZzNURGw2TFRkZlZWQXlUVU5EYVZGUkdpSkJTRTR3UlRkSFppMDRURU55YzJsTlR6QjJUR1ozWDFZM1UxZEhSVWN3Vkc5UjplYjI0M2VmZg",
-      "title": "Strategic Growth Director, Health",
-      "company": "HDR",
-      "location": "Philadelphia, Pennsylvania",
-      "is_remote": false,
-      "date_posted": "2026-12-16T00:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://www.talent.com/view?id=646393042787240466",
-      "description_snippet": "DescriptionAt HDR, our employee-owners are fully engaged in creating a welcoming environment where each of us is valued and respected, a place where everyone is empowered to bring their authentic selv",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGvyiOjp099J5-7xGbHk4vJEnjeg6WOIiBd7ys&s=0"
-    },
-    {
-      "id": "aG5lRFJET25QN0Rtb1dBREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVVpoWld4RU5uSkxTa2x5UWxFMlluVmZRelZXUTA1S01HOUVObk16WVZSYU5VY3piV2hhZEVGTFpsZEtVMVpVUVRVeU1XeDJPRFV3VVZwcGNIQmlhVTlhV2pnd1dUVjJMVFZxVlhveFpYWTRTRE01V0hkUFdVVldjM0pLTVVGaFpuSm1WREZ2WVhVeFpFNWpTMlpsVG5KbGFFVnBMVGx0TjFac1owVmhaakl6TkRSSldHWVNGMnRGT0dwaExXWkdTRTVpY3pGbE9GQnZkRmRaYVZGakdpSkJTRTR3UlRkRk0zVndaelJoTlVWdlpsUnJjSEpqZHpGemMzaDRVRk4yWDBWMzpkMTBiZTU5NQ",
-      "title": "Femtech Insider Ltd. is hiring : Remote Director : Content & Social Strategy in Mi",
-      "company": "Femtech Insider Ltd.",
-      "location": "Remote",
-      "is_remote": true,
-      "date_posted": "2026-12-16T00:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://www.recruit.net/job/femtech-insider-ltd-is-director-jobs/6EF3E59E853EF9A1",
-      "description_snippet": "A leading parenting products company in Miami is looking for a Director of Content & Social Media.This role is responsible for defining and leading the brand's voice across digital platforms, crafting",
-      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://recruit.net&size=128"
-    },
-    {
-      "id": "aG5lRFJET25QN0Rtb1dBREFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3Q2WVVOdmFsOUNVbkIyUWxsTWRGTlhORkZNYURsQ1VITjRXR1Z6VjFsbWFHMUViVmR3ZFY5Wk1TMXFTR05vVlZSak5FTlpUbXgwYjJkc1p6VTRjVGxxU0dGR2NqaEpRVGswVWxCclEwMXpkbGw0VjNaWGJ6WnNOVmhNWmtaVFNYRlJPWFZGWVRSMVNVMTNOa3hmWW1aTmNqVmFRV1JtVWtSSGQzTlFTbkJLY2taMGVHVVNGMjlWT0dwaE9GOU9RWEpsVURsMU9GQnFka3h2YlZGakdpSkJTRTR3UlRkR01IQnRaa1p3Tm1GV2NtRkxMVFppYTJ0UFVWcHRTbXBoUVVoMzpkMTBiZTU5NQ",
-      "title": "Femtech Insider Ltd. is hiring : Remote Director : Content & Social Strategy in Mi",
-      "company": "Femtech Insider Ltd.",
-      "location": "Remote",
-      "is_remote": true,
-      "date_posted": "2026-12-16T00:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://www.recruit.net/job/femtech-insider-ltd-is-director-jobs/6EF3E59E853EF9A1",
-      "description_snippet": "A leading parenting products company in Miami is looking for a Director of Content & Social Media.This role is responsible for defining and leading the brand's voice across digital platforms, crafting",
-      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://recruit.net&size=128"
     }
   ]
 }
