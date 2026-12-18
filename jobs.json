@@ -1,21 +1,57 @@
 {
-  "last_updated": "2026-12-17T17:01:26.707126+00:00",
-  "job_count": 6,
+  "last_updated": "2026-12-18T01:53:55.384106+00:00",
+  "job_count": 9,
   "jobs": [
     {
-      "id": "RzFiRi1qX1haMVBmTWtnZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWFptWlZKRmQxVkpaSEZJYkY4M1FVRm9aV3hLVkU5UGFWZ3RkMFkyUzB3MU1YRkZNbk53TW5CMWRWWk5jMjFzWlU1b1MxaDFPSEl5Wm5KR1VqTmFNREF3VkhVdGRqUTNiMmRYUnpOQlVEbEZWR3RzTkRVMU1VRXhTbVExWkZoaFFtOXFaSEJHVFRkRGR6TllaSGhMWWpsRmNIaFlaRGx0Vm1nNE4xZHBPR1F3VUdWa1dqWVNGMGw0Vld0aFgwOW5UblJVVlhObFRWQTRUVzU2WjBGSkdpSkJTRTR3UlRkR1RHVktXR1ZGWm5aWGJVNHpaMjFGTW1aV2RuWXRVRmhpVkhaQjphZGVkNDlmOQ",
-      "title": "Registered Nurse - Women's Diagnostic Services - Per Diem",
-      "company": "RIVERVIEW MEDICAL CENTER",
-      "location": "Red Bank, New Jersey",
+      "id": "akdfbGZkdWxUVVhYUk96bEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakV3TlVGcWNVeE9Xa1phV0VJM2FVNDJjVkZoVXpKa1ZVbG1lbWRCUXpKMGNVMDVlVUY0U0ZKcGRGSk1kWFppZEZsU1NtZ3lTSFoyVVVKQmJGZHdObXhxVTI5bFRVVlpWa2hrUVc5NFVDMUhkMWhWVlVoblFscFJXRkJzWmxvME5rMVRXV3BCZDA5SUxWTnJkVnBzTTNKTU5qVm9XSEl6VVY5TGJrZHlabE4xVm5kSU1HSVNGME0xU1d0aExXMW5SMjh5ZHpWUFZWQm5XbGREYlVFd0dpSkJTRTR3UlRkR1ZVMUhOazV6YkhWWVNVTmxUVWRtVVZaM1NIVkdWamRPUjBsbjpmMWVmNWI3Nw",
+      "title": "Practice Manager - Cayuga Primary Care and Cayuga Women's Health",
+      "company": "Centralus Health",
+      "location": "Ithaca, New York",
       "is_remote": false,
-      "date_posted": "2026-12-17T00:00:00.000Z",
+      "date_posted": "2026-12-17T16:00:00.000Z",
       "salary": "",
-      "apply_link": "https://jobs.hackensackmeridianhealth.org/job/borough-of-red-bank/registered-nurse-women-s-diagnostic-services-per-diem/19511/104703919744",
-      "description_snippet": "Our team members are the heart of what makes us better. At Hackensack Meridian\n\nHealth we help our patients live better, healthier lives \u2014 and we help one another to\n\nsucceed. With a culture rooted in",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoAW4mb0qn-av35cmVWlrxCpgT_B94k9f3lw_g&s=0"
+      "apply_link": "https://www.linkedin.com/jobs/view/practice-manager-cayuga-primary-care-and-cayuga-women-s-health-at-centralus-health-4502002743",
+      "description_snippet": "About Cayuga Health\n\nCayuga Health offers patient-centered, comprehensive health services at Cayuga Medical Center in Ithaca; Schuyler Hospital in Montour Falls; and more than 40 medical offices in th",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhgLJHNcOnoDPgw2AeUbxrFl-Tkd8aSVmIMRPz&s=0"
     },
     {
-      "id": "cnc3MnFuZU4xTXpmWklsaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGxCYVhSMVp6VnJTR2hoU0dsM1gyMU9WRVpWYUhob0xXNU1la0l0U1V0alprd3lNVEZpT0dOaFZHUnRTMmhTY1VkTFNFOVFiMXBHTVU5RFFXOURUa2hyWW5kbFFVSmliSGgzWDFoWGEyaDZNbUZOU25Wa1kzTlNZa1poUlhvMVkyaFFWakZ6UmxKRmF6TkVaR05HVjBJeGRFeDNkVVpXVVU5WE1XUkdkRmw2V25NdGJFa1NGMGw0Vld0aFgwOW5UblJVVlhObFRWQTRUVzU2WjBGSkdpSkJTRTR3UlRkR09XSTVkMnQzVERGcFF6SmZVWGxRVjNCcFRXRmpWSFJVVUVkMzo5NTg4MTdmYQ",
+      "id": "YlNJR29MUXJXeEtVTU81VEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVVpzT0VkblowZHlNSEpQWWxkclIxZFJYekl4WDFobFEwZzRWak5tV2tKTVpVOVpiekJ5TldGTFlteHVkRlozTlZGSmRsaDBaVzh3ZWtGM00xUlRSbGMzVVVGVk5qVmZRWGRtTUd4T1dXaDNkR2wyV1RCZk16QklkaTFRWkdsb1RUaEZkbXRzWTI5clFUbFlVVVZ6VDNJelUxazNTRzFGUVRscVUxRm5SVVprVTJaUU5IZ1NGMTlLUld0aE5VZFlRamxQYXpKeWIxQnNUbmxyYTFGSkdpSkJTRTR3UlRkR1NFMUNaeTFzUlU1M1UyOWtNMGRFY1V0bVJUbEdZbEpxTTBwbjowZjI3ZTA4ZA",
+      "title": "Women's Health Nurse Practitioner- WHNP Spanish Speaking",
+      "company": "Denis Development",
+      "location": "Brooklyn, New York",
+      "is_remote": false,
+      "date_posted": "2026-12-17T15:00:00.000Z",
+      "salary": "$90 - $95 (HOUR)",
+      "apply_link": "https://talents.vaia.com/companies/denis-development/brooklyn/womens-health-nurse-practitioner-whnp-spanish-speaking-283994556/",
+      "description_snippet": "Women's Health Provider (NP Or PA)\n\nModern Brooklyn, multi-specialty medical center dedicated to providing compassionate, patient-centered care to Brooklyn and surrounding communities. As we continue ",
+      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://talents.vaia.com&size=128"
+    },
+    {
+      "id": "Y041TjdZazZpUkRoLVUtNkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbk56V0MxVVYwSnViVE5FZVZWTlVsZE9hbFF5UkMxa1RtVlVjM1Y2YWpoM1ptZDViVGR1T0ZaWk0xTXpVbkpQVFRkdmMyVlFjakpXT0c0eFIzbHFSbFl3Y0ZCV0xVMVRaVTVJY1ZaV1JsbFVSWGc0TmxaTFIxVnVaRmxpZVMwM1kyNVFOV3BPVTBOblZXTkdiWGxwWldjeWRHRXhaMGhWZVZvMldWRkxSWFJIT1hCRFQyRVNGMGsxU1d0aE4zRjFVRTl4TFhoak9GQnNUMjFHWjFGSkdpSkJTRTR3UlRkRlkyMTRXak4xYW5SWVJWSTNaSEEzVEhKV1ZDMXVTREF6WlhSUjpkNThmMjdhYg",
+      "title": "Associate Brand Manager, Benefiber and Gas-X job at Haleon in Berkley Heights, NJ, Warren, NJ",
+      "company": "Haleon",
+      "location": "Remote",
+      "is_remote": true,
+      "date_posted": "2026-12-17T05:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://remote.co/job-details/associate-brand-manager-benefiber-and-gas-x-44641c9b-fb43-4032-bab9-661a9e6c3dce",
+      "description_snippet": "Title: Associate Brand Manager, Benefiber and Gas-X\n\nLocation: Berkeley Heights New Jersey\n\ntime type\n\nFull time\n\njob requisition id\n\n549765\n\nWelcome to Haleon. We\u2019re a purpose-driven, world-class con",
+      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://remote.co&size=128"
+    },
+    {
+      "id": "amttWFJ1aFdZUlRSM0dsaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVFoyZEVkNlVHbEhSM2RJVjA5NFREVmlZV3d5UmtkaFkxRjRiSEJDWTNkYWJEQlBjSEZZYzFvMFVVODFSMkkwTjJoaFRHeE9MVkUxVkZRMVdqWm5aV1ZPWmt4b2NEaFNlSEkyVXpsSWExVk1UMlZzY1dwRFkwVk5SRXQyYmpKWFNtWklNR1Z2UkhoUU5IZDZiVGh3ZDJ0WFpUWnlhMnA0VjFoTGJsaFdURWd6UjJOYU56SVNGMTlLUld0aE5VZFlRamxQYXpKeWIxQnNUbmxyYTFGSkdpSkJTRTR3UlRkSFdEWTVOSGhQUlhsU2R6bE5SMWhOVkU5eVFrWmxZMkZJT1c1UjowZjI3ZTA4ZA",
+      "title": "Women's Health Nurse Practitioner- WHNP Spanish Speaking",
+      "company": "Denis Development",
+      "location": "Brooklyn, New York",
+      "is_remote": false,
+      "date_posted": "2026-12-17T00:00:00.000Z",
+      "salary": "$187,000 - $198,000 (YEAR)",
+      "apply_link": "https://www.indeed.com/viewjob?jk=57c2bdaf39ac1afb",
+      "description_snippet": "Job Overview\n\nModern Brooklyn, multi-specialty medical center dedicated to providing compassionate, patient-centered care to Brooklyn and surrounding communities. As we continue to expand, we are seek",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF88qOaEURr5S0EJCSnbcR8ulrU2Rv6PH4QyAR&s=0"
+    },
+    {
+      "id": "cnc3MnFuZU4xTXpmWklsaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3RhYUZoT05GTlBibHByUlhOM1VqUm1jemxDUkV4S2JGQnpYMWd4VVVsR09FeHhSRlJCYWtSWE9UWm1XR2RHUVdGQ1EwSmtZbFJ4ZDBSVUxYWkxkVWs0VURNMFVYTlhNRUphTlU5dFVHeDRkVlJyWldjNGJtUXlUMk5LTkdGcmJ6QnpSRmgxVUdOVGFGQkdOakJPVEVWbVVVa3lUMTlaT1c5V2NIZG9SbXhUYm5OM1dqa1NGMTlLUld0aE5VZFlRamxQYXpKeWIxQnNUbmxyYTFGSkdpSkJTRTR3UlRkSWVHTlNWWFpTWTJabFNuaEVWMWxxTmw5elVtbHRZM1l5TW5CQjo5NTg4MTdmYQ",
       "title": "Director, Product Management (Womens Health, Pregnancy and Fertility)",
       "company": "Labcorp",
       "location": "None, Massachusetts",
@@ -27,19 +63,7 @@
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6SP4egjxLIH8IVRLDJ3OUlZRgNAPfP6fb70vY&s=0"
     },
     {
-      "id": "dWRmVXZyVEt3ekNyQ1V4MEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVU15TFhwamFEY3pYMlY2V0hsVFVYZEdTbmN6T0hob1kzZHNTR1ZoVUdscE5rZFhjMnBoVkZjMWJXbHZjVTVWTkVaWlZVWnliekl0YW10UWMwZGFTME5oVUdWS2VIaExVbEZMU0hWU1JWTnZTMnhyYkRSVlZGTnRPV3RTT0dWd2N5MW1RVEpDYW1WcFlXdGlPRTVEYWpaU1pUWnZaMTkyYjBadFV5MVZZM0UyY0dVdE5Vd1NGMGw0Vld0aFgwOW5UblJVVlhObFRWQTRUVzU2WjBGSkdpSkJTRTR3UlRkSVNUQmtPRU5IVkVSMmQxSnhOM2hDU25KV01XbzFSM0Z5ZDNKQjo0M2I5ZTc1YQ",
-      "title": "Medical Assistant (FGP) - Manhattan, Center for Women's Health",
-      "company": "NYU Langone Health",
-      "location": "New York, New York",
-      "is_remote": false,
-      "date_posted": "2026-12-17T00:00:00.000Z",
-      "salary": "$61,693 - $61,693 (YEAR)",
-      "apply_link": "https://www.ziprecruiter.com/c/NYU-Langone-Health/Job/Medical-Assistant-(FGP)-Manhattan,-Center-for-Womens-Health/-in-New-York,NY?jid=452a6e85209edb62",
-      "description_snippet": "NYU Grossman School of Medicine is one of the nation's top-ranked medical schools. For 175 years, NYU Grossman School of Medicine has trained thousands of physicians and scientists who have helped to ",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsPMkxmQ-YeKNyXgBVPQEayTTgCfJUqXHjg9al&s=0"
-    },
-    {
-      "id": "RzFiRi1qX1haMVBmTWtnZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVTFCWW1KS1NqUkZielprV2tSblYwdGZTM0JYTFVaM1ZrRmZWa290ZWpaRE9FbFBZV1JmZEhocU4wdzBha2R6WW10MWJVMXZUeTFGZUZWeWFVVlZibVJUZEc1cFFUZHlSRkZRT0dSTmFqTlBSRVZmYm10SGVGZGtNaTE2TWtaT1ZVeFlibWRGVm01bE0yNUdibWhSUld4T1h6TnJiSE5ZZUdvMlFtVTBaMUI1Wld3MGIyUVNGMUJDVld0aExYcG1SbUZwWW5CMFVWQTVTM0Z1WjFGakdpSkJTRTR3UlRkSVIyeFpaMnRWUmxoalpuUk5Sbmd4UkZoTVYxTm9ZVVJ1YjFGMzphZGVkNDlmOQ",
+      "id": "RzFiRi1qX1haMVBmTWtnZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV3BqVGtGSWJ6SkxOelpHZERSRlVuUTJjbXhSYVhrNUxTMWpUMkUwUm5SclVFdGFXakUyYmxwRGREZEVXRWwxY1dwUFZGZEZaRGxJUlMxWFlrdFJZbTFpUmpCVllXcENVbmhQTlhOc1kwcHpVWFpFVjFCMU0xaHZVMFpsWVhwaVl5MXBSVk5CWmtRMGVuUnRNMmxvY0VScFpXUkRMVGxYT0RkcVFtNXJjMmRHWVhaMFozRVNGMTlLUld0aE5VZFlRamxQYXpKeWIxQnNUbmxyYTFGSkdpSkJTRTR3UlRkRk1HUnFWakpTWHpJeE4wbFBlVGh6TUdabE1sRTRjMTlCV0U1MzphZGVkNDlmOQ",
       "title": "Registered Nurse - Women's Diagnostic Services - Per Diem",
       "company": "RIVERVIEW MEDICAL CENTER",
       "location": "Red Bank, New Jersey",
@@ -51,7 +75,31 @@
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoAW4mb0qn-av35cmVWlrxCpgT_B94k9f3lw_g&s=0"
     },
     {
-      "id": "djMwMjZNV2s3T0tGMFVWWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa05SVDFsM1UwZEtRVXBHU2poQmJqZGphR0p0TTBwMFFrZFlSRkZhUVVac1ZYQkpVblJ0UWxVMFZqWmZXbU00V0VWb01VODNTV1p3VDNkV1YyazFkVzU1ZURKMVVITlNWWGhoVGpkVUxVNTViWGxOV1ZWcGNGSkJjalV4UTNNd1RWZFdjMUpLTkc1ak5YZGZNRUo1WkVwblNHSkRRelZSWlY5ck9YUTBVMUYwVW0weWQySVNGMVJDVld0aE9YWkhUaTFMUjJoMlkxQTJZazlFYVVGUkdpSkJTRTR3UlRkR1ZFNTRSVlo1ZFVKamFHeENiV1ZUUlRkeVFVZHpUbmR5U1RSbjpjMTUxNDYxNQ",
+      "id": "RzFiRi1qX1haMVBmTWtnZkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV3MwVEc0eU1ERXllREZvZGw5Mk4zSnRPVGxxWnprNWNtbHRZbVJwTFVweVdUSkxRVXBXTFZSbGRETnpWMGhMVXpRdFZUUkpURmwxUjBoNk9FbEpRazVMZW1sRE0zSlFaWFI0TjJWNVpUZFlUbFJtZEROM1QxOTBkR05yYlV4TmRYcFdNVVZwWkhaVE5FcE9iWFJMZGtwZlZtbHpPV1IzVERka2JEQk5SVXRsYlVSTGRFUVNGME0xU1d0aExXMW5SMjh5ZHpWUFZWQm5XbGREYlVFd0dpSkJTRTR3UlRkSFEwMDRVRmhDWVRaNlJtUnhOa3hOTVdNMVYwNTZVblpLU3paUjphZGVkNDlmOQ",
+      "title": "Registered Nurse - Women's Diagnostic Services - Per Diem",
+      "company": "RIVERVIEW MEDICAL CENTER",
+      "location": "Red Bank, New Jersey",
+      "is_remote": false,
+      "date_posted": "2026-12-17T00:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://jobs.hackensackmeridianhealth.org/job/borough-of-red-bank/registered-nurse-women-s-diagnostic-services-per-diem/19511/104703919744",
+      "description_snippet": "Our team members are the heart of what makes us better. At Hackensack Meridian\n\nHealth we help our patients live better, healthier lives \u2014 and we help one another to\n\nsucceed. With a culture rooted in",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoAW4mb0qn-av35cmVWlrxCpgT_B94k9f3lw_g&s=0"
+    },
+    {
+      "id": "OG9SQmZpY3pod043QTZYTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVmx4YlhKb1JrMDFSMWN3WkUxWlZGaFFUa0ZFUkVWTFgwb3hlV3hNUW1kb1pqZG9URFJYTFhZemNITkVZazFuUTI5ZmJWTlhRVkZwU1Y5d1dFUk9kMkphU3pKVU5FbGlVM05RWmxWcVdrd3RkbGhpY25kMVZrZE9kV281VVRRdFFteENSMWR6Wm1sRloxcHVWMUJ6VGtGbVZGRmFWa281Ym5aVU0wRjNMVEJ0VFZCUmRqUVNGMGsxU1d0aE4zRjFVRTl4TFhoak9GQnNUMjFHWjFGSkdpSkJTRTR3UlRkR2RXaDBabWd6WkUxcFZuYzVSa2wxUkU5clYxZGtjWFZ6UTFObjo1ZjMyMzQwOA",
+      "title": "VP, Client Strategy - Patient Engagement",
+      "company": "Lumanity",
+      "location": "Morris Twp, New Jersey",
+      "is_remote": false,
+      "date_posted": "2026-12-17T00:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://www.talent.com/view?id=649941877873315049",
+      "description_snippet": "Overview/About Lumanity Lumanity is dedicated to improving patient health by accelerating and optimizing access to medical advances. We partner with life sciences companies around the world to generat",
+      "employer_logo": null
+    },
+    {
+      "id": "djMwMjZNV2s3T0tGMFVWWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV0l4YUU4M1RWbHJkSFJDVGxKMU4ybFFNRGhETkRjd1dFbHdlREJZZEdaNlFuQnNlVmxqYldGc00wUXhURTFHVVZjMGNsazBPVEJEYW5ST05WZFNkbk51UjJOS1MxWXlZVUZrUWpjeVNTMTBOVmxoWTA4eFZXbHhTVmxNYUVoMVVYcExORFJzY1dSWVNXSmhObkZGV1c1Rk5uUlFaVVZZU25Wc2NXSnZZbWt6YXpkTFdsVVNGMHRLU1d0aE56WjJUMHR4Vm5ObFRWQXdUMHgxYjFGUkdpSkJTRTR3UlRkSVJGZHNNVEIwU25kWWMwMUNjWGxTV1RKSVdHMUpkakU1WkcxMzpjMTUxNDYxNQ",
       "title": "Communications & Marketing Manager (School of Public Health-\tHealth Policy and Management)",
       "company": "The Johns Hopkins University",
       "location": "Baltimore, Maryland",
@@ -61,18 +109,6 @@
       "apply_link": "https://www.linkedin.com/jobs/view/communications-marketing-manager-school-of-public-health-%09health-policy-and-management-at-the-johns-hopkins-university-4503249293",
       "description_snippet": "We are seeking a Communications & Marketing Manager who will responsible for the communications, marketing, and public affairs functions for a relatively small to moderately complex department or cent",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiydTebxyFC99bX1ZXI8FDqhR7iQBhJKuSX7j6&s=0"
-    },
-    {
-      "id": "amttWFJ1aFdZUlRSM0dsaEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVGg0ZVdKR2FqZHlSV1k0VEVSVmFWSlhibHBhV20xeU5ITkNRek5oYkZWbVZXcFFhQzFLVld3NFlrVkdUbFZMUnpGNVFYUkVNMnAyV1hWU1dIa3pMVk0xYVZWT1FUazRiekJtVFRoMU5GSklibDh6VVhCelpUbDBRa2hXV1ZWNmRFVXlaeTFSTlZCZlNWbFdObTFrUzBRMlVDMUphVE5yZFRCbGVsaGpSVVpFZDBVMk5VWVNGMGw0Vld0aFgwOW5UblJVVlhObFRWQTRUVzU2WjBGSkdpSkJTRTR3UlRkSE4xZDNZV0Y1VGtSaFpHZHVTVjlmVW1ZMlh6SjBNVUZHVUVSMzowZjI3ZTA4ZA",
-      "title": "Women's Health Nurse Practitioner- WHNP Spanish Speaking",
-      "company": "Denis Development",
-      "location": "Brooklyn, New York",
-      "is_remote": false,
-      "date_posted": "2026-12-16T21:00:00.000Z",
-      "salary": "$187,000 - $198,000 (YEAR)",
-      "apply_link": "https://www.indeed.com/viewjob?jk=57c2bdaf39ac1afb",
-      "description_snippet": "Job Overview\n\nModern Brooklyn, multi-specialty medical center dedicated to providing compassionate, patient-centered care to Brooklyn and surrounding communities. As we continue to expand, we are seek",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF88qOaEURr5S0EJCSnbcR8ulrU2Rv6PH4QyAR&s=0"
     }
   ]
 }
