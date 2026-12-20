@@ -1,102 +1,66 @@
 {
-  "last_updated": "2026-12-20T01:36:34.809199+00:00",
-  "job_count": 8,
+  "last_updated": "2026-12-20T15:56:05.480237+00:00",
+  "job_count": 5,
   "jobs": [
     {
-      "id": "RmtkSzYxTVBNYWFrVVBkZUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWFpUY1ROTFNuRTRTWFJZWDBNd1ZHcHJaelpZVldJMWNWODRhVEpYWDNkaE4yZzNTWGM0VERsdmMySlhOVVZHUW1sUWJuUjFNV1kxWTNSeGJqaGFjbDlHY0drM1EzRkNabHBsYTNoNE1GY3dkamx1ZVRKUExXVlZjbTFuUVU1VldqTTNSSEZMTm1wTWMzRTFhVFUxVjFsRFFVcDNVek5uYlZGU2NYbElNa2RhUkhkTFdGTVNGelJFUVc1aE5GZ3pUR1pQUjNoak9GQjRVRzFUTWxGdkdpSkJTRTR3UlRkSFMzQXRhRWRvZW01WGMzaHJjbVJ4WDBSTVZ6RmFha3R5T0dwMzphOGE4YzcxYg",
+      "id": "NmVRM0FYNGFvb3h5a0Zyd0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbTUyUkRCc1dUVnlhM1J3ZWtkeFNUZFphV1ZLWkU5VFdUbG1VMnBRUW1SMlpUQldYMU10WDFWNGEyODNjREJUUXpkMmVtUlhSamwwZUdwT1FrVlBkMUo1UWpoamJrbEpjRVZ3VG1aa1RtUnJkazVPUkZwcE1FUnNhakJyV1Rjd1JWQjFYM05zWkc1VFYwdHlNRzlNU1c5NE5VVTNlbVZpZFZnelNWbHNRbTlqTTNCeFMwb1NGMUIyYjI1aExWTXlSa3BmUm10UVNWQmZkbUptZFZFd0dpSkJTRTR3UlRkSWEzVnlhMGhtWTNGVGR6QmpSbUZ6UjFwU2IyNUtYMFpPVFZsUjo0NDBmMGNjZA",
+      "title": "Per Diem Integrative Health & Lifestyle Specialist (FGP) - Manhattan, Center for Women's Health",
+      "company": "NYU Langone Health",
+      "location": "New York, New York",
+      "is_remote": false,
+      "date_posted": "2026-12-19T23:00:00.000Z",
+      "salary": "$39 - $67 (HOUR)",
+      "apply_link": "https://www.ziprecruiter.com/c/nyu-langone-health/Job/Per-Diem-Integrative-Health-&-Lifestyle-Specialist-(FGP)-Manhattan,-Center-for-Womens-Health/-in-New-York,NY?jid=ce9968854b797727",
+      "description_snippet": "NYU Grossman School of Medicine is one of the nation's top-ranked medical schools. For 175 years, NYU Grossman School of Medicine has trained thousands of physicians and scientists who have helped to ",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsPMkxmQ-YeKNyXgBVPQEayTTgCfJUqXHjg9al&s=0"
+    },
+    {
+      "id": "RmtkSzYxTVBNYWFrVVBkZUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXUzFXWjBJNVVrdDBUR1ZyUTA1WVNIWk5WbmxEYm01b1JqVnpVbWRHVEhBNFdYcHNSbXN6VlVZMmVta3dSamRvYlVKNE5USmFkMDV1VFhSUVJqSjNUbUpHY2xsdE5FUTBlRkpCWVVwME5IcEJkbE50V205SFRXNVBPVUpoYlhkMVJrWkhlbm96ZGtaWVFrUTRWMlJYY2pCTVFWUm9VVkp1TVhOUVNWY3hNM0EyVm5GU1RGSVNGMUIyYjI1aExWTXlSa3BmUm10UVNWQmZkbUptZFZFd0dpSkJTRTR3UlRkRlJuWjVPRkpxZW1SRGMwUmZXWEZuYURaclMwaFBSbFkyVEZabjphOGE4YzcxYg",
       "title": "Executive Director, Marketing - Women's Health and Reproductive Genetics Segment",
       "company": "LabCorp",
       "location": "Dover, Delaware",
       "is_remote": false,
-      "date_posted": "2026-12-19T07:00:00.000Z",
+      "date_posted": "2026-12-19T00:00:00.000Z",
       "salary": "",
       "apply_link": "https://lensa.com/job-v1/labcorp/dover-de/executive-director/7442a96981421cfff4232547e09826d5",
       "description_snippet": "Executive Director, Marketing - Women's Health and Reproductive Genetics Segment\n\nLabcorp is seeking an Executive Director, Marketing, Women's Health and Reproductive Genetics Segment, to join our tea",
       "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsKK9epJiwOgZndBmkVLn6d97xLh_8G1Dcv4-3&s=0"
     },
     {
-      "id": "NjVwRU9GMU9BdHI0dmlVRUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVkJyWVRoVGRGbGpYek5XVXpFNFluVkJSMHA0VkZSUlJGQnZVVUo2T0RKclgxVlZaRW8xVDFObVkyWXhTVlpyU0cxQlZHbGlZeTFtVTIxSFYxZEdYemx1U2xCQ2VpMU1NM2x5WmxWV1UxQmZURFIxTjNkS1JGRkNWek0wWDE5WE5FVjZZVFYyZUdkSlIyOVVTVkZ3VVc5RGVIVnRjWGhEUjIxVVVuSlZNVGwyTFVkMVZWQVNGekJFUVc1aE9IWm9RVFpIVUhObFRWQjZPSHBMY1ZFd0dpSkJTRTR3UlRkR1ZFcDZhV2xTZG1ZM05WY3RiVVZSVm01TGJXdE9SamRXY3pSUjphN2RlNDIzYQ",
-      "title": "Womens Health Business Specialist - Manhattan North",
-      "company": "Astellas Pharma US, Inc",
+      "id": "RmtkSzYxTVBNYWFrVVBkZUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTB6WW5sdVZEQk9iRlpxYzBsUVNtSXpVWFpNVVdOS1MycFNWbFZpYnpZMFJWTTBNWEkwUkdOSU9EaHRZekp5Um5kc05XZEhjRmd4VFRoU1dVVjVXRWhvVWw5VGNEQktXamhyYUV0NmFuVk5OM1ZsZDFOVmEwOUlRbXRWUTFCZlZVTktMVGh5UzA5elFtc3plWGQxY1VKNFYwOXdSMlEwU2tOR1ZGTjROV05CYUhRMlp6TVNGMVJtYjI1aE4yRTBUbkZwTm5ObFRWQjNUMWh1YzBGckdpSkJTRTR3UlRkRldFMWtOMGxLUjJaR1JEaHlXRE5PZFRCVlltbERYMmx0VDFCUjphOGE4YzcxYg",
+      "title": "Executive Director, Marketing - Women's Health and Reproductive Genetics Segment",
+      "company": "LabCorp",
+      "location": "Dover, Delaware",
+      "is_remote": false,
+      "date_posted": "2026-12-19T00:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://lensa.com/job-v1/labcorp/dover-de/executive-director/7442a96981421cfff4232547e09826d5",
+      "description_snippet": "Executive Director, Marketing - Women's Health and Reproductive Genetics Segment\n\nLabcorp is seeking an Executive Director, Marketing, Women's Health and Reproductive Genetics Segment, to join our tea",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsKK9epJiwOgZndBmkVLn6d97xLh_8G1Dcv4-3&s=0"
+    },
+    {
+      "id": "LVFQSGJVV3JMTjR6RVhxeEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbEU0Y2pka1ZWcDVWMWN0ZDJJMGFYTXRXVmhOTnpndFprbDVYMGc1ZDBSTmNubDVRakUxV0MxU2VrMHRlV2h0Wm5SMGJ6ZFliR3MwUjJwcGIyRlliSEF5UXpkbU5sbGpaVTlGYzBWbU9HYzRTSGsxVEVGa2VtODVWMnBLVERGRU4yNUthSGxpYVRCcFRUWkRkM2RSWkZjeE1pMTNNMUpET1ZwYWVUZEhUMlJ5YmtSaFFsb1NGMVJtYjI1aE4yRTBUbkZwTm5ObFRWQjNUMWh1YzBGckdpSkJTRTR3UlRkR2VESXdiRk5xUmkxVVNYZEhUWEZtTW5kaFdFdHdla28zUTJSQjoxMWQ1NWVlZQ",
+      "title": "Women\u2019s Health Physician Assistant Supervisor",
+      "company": "Ascension",
+      "location": "Baltimore, Maryland",
+      "is_remote": false,
+      "date_posted": "2026-12-19T00:00:00.000Z",
+      "salary": "",
+      "apply_link": "https://mdapa.webscribble.com/job/women-s-health-physician-assistant-supervisor-baltimore-md-ada36b435af0348db8e10e3b63c0fdefb",
+      "description_snippet": "Your future role at a glance\n\nLocation: Baltimore, MD\nFacility Name: Ascension Saint Agnes Hospital\nSchedule: Full-Time\nBase salary: $52.27 - $72.13 per hour\n\nAnnual CME allowance\n\nGenerous Paid Time ",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUjtk63ZJiFDsXL7PfvQsVMXH5sRgHTB3odZ5k&s=0"
+    },
+    {
+      "id": "eFVLcEhSM0hadkQ0eVktQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbmRpUzBJeldsSmlOV2RyZDAxVVlVcHlNRk52TldWQk5XNW1hamt3U0hSSFYwRlBlVTltU1V0TFRucGZVa3RFTFY5TGFYbFpSSFJ0YWxWalNYVm5Za1YxZEhGck9WTjBURlY0ZDBNelgyTmhhRlF4UkhGeVNqVlBRakIxWVhWMVNFWm1lbE13UW05QlRuTldaRzlJVkhwdlRtaDBhRjlXT0hkNGVGRnRXVVo2TldkVVNHd1NGMXAyYjI1aE9ESXpTWFpQYkdvNU5GQjVXbkZQZFZGM0dpSkJTRTR3UlRkR1VrTlFhVTFZWm01RlJEVklaV2hIZFhSbFVsaGpabXd0YWtwQjo0NDhlZTk4Ng",
+      "title": "PSch Associate Dean of Communications and Marketing",
+      "company": "CUNY",
       "location": "New York, New York",
       "is_remote": false,
       "date_posted": "2026-12-19T00:00:00.000Z",
-      "salary": "$83,790 - $132,000 (YEAR)",
-      "apply_link": "https://www.theladders.com/job/womens-health-business-specialist-manhattan-north-us-astellas-manhattan-ny_90396271",
-      "description_snippet": "Women's Health Business Specialist - Manhattan North\n\nPurpose and Scope\n\nAchieve territory sales goals by promoting Astellas products and services to physicians and other medical personnel within assi",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_gvi8Ehb0VD7mD1QStkLofyb6WtzotD2kwedy&s=0"
-    },
-    {
-      "id": "NjVwRU9GMU9BdHI0dmlVRUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXak5qZEMxaVFtdHVYek52U2xvMVRuTlRXRUp0VDJoblNuVjRTVlJwUkMxTE9WRmhSazR4ZHpSbGRuWkJlR05aV25WdlpqTkxlRzEwWlY5MlZHUXlZV2x1V0dOM1NGRlBURGN3T0hOZmJEQm9UbE50VTB4RlpscHhiSGhSYVhGTmVEVnlOR1V5TTJsWVRtZHZialF6UW1wVGNVSmZaWHBJWVhnMlgycDNNak00ZEZjd00yMFNGelJFUVc1aE5GZ3pUR1pQUjNoak9GQjRVRzFUTWxGdkdpSkJTRTR3UlRkRmFtNVNiWEl3YjFBMFdtY3haVU5FVDFNMmJHUnNVVEJvYWxOUjphN2RlNDIzYQ",
-      "title": "Womens Health Business Specialist - Manhattan North",
-      "company": "Astellas Pharma US, Inc",
-      "location": "New York, New York",
-      "is_remote": false,
-      "date_posted": "2026-12-19T00:00:00.000Z",
-      "salary": "$83,790 - $132,000 (YEAR)",
-      "apply_link": "https://www.theladders.com/job/womens-health-business-specialist-manhattan-north-us-astellas-manhattan-ny_90396271",
-      "description_snippet": "Women's Health Business Specialist - Manhattan North\n\nPurpose and Scope\n\nAchieve territory sales goals by promoting Astellas products and services to physicians and other medical personnel within assi",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_gvi8Ehb0VD7mD1QStkLofyb6WtzotD2kwedy&s=0"
-    },
-    {
-      "id": "V3ptZzQyUmZoRzFjU1drU0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbWhaTld4TlRWZzRTRzVNY0dFME0yMXFNRUZhZFU1bGRFSmFSVUpPYlU5NlJrUmpNbEp6U0dSUFJEWkxWRVpMY0haWE5Vb3RhMGMyTmtNMlNtUm5hbUZNUWsxM1J6TlpaMFZJVEZoSWEyRnBNbVpvV25KbVN6ZHpURE5YVDFWRU9HSkdRMGhzT1VKblJEaFJURE50VEZSUU1tRjNPRVZsYVV4VGVVVjZlSGxFTFdWMFJ6a1NGelZVUVc1aExUTTBRMkpVU2pCUVJWQnVURTlTT0VFNEdpSkJTRTR3UlRkSFNsVlllSFZWU2pKZlVIVlRUbEpqUVhKalV6Rm1kRGRITWxsMzpiNWZlMjYwZg",
-      "title": "Vice President of Growth",
-      "company": "Kooth plc",
-      "location": "Remote",
-      "is_remote": true,
-      "date_posted": "2026-12-19T00:00:00.000Z",
       "salary": "",
-      "apply_link": "https://jobgether.com/offer/6b2543de29a150d73580aee2-vice-president-of-growth",
-      "description_snippet": "This is a fully remote job, the offer is available from: United States\nAbout Us:\n\nAt Kooth, our mission is to create welcoming, accessible spaces for personalized digital mental health care that empow",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgcwB0mxfndc1B-kRsLEsPVaBa29Y1tl4u9TEa&s=0"
-    },
-    {
-      "id": "Y3dQOTJCZHRvRHotU0R2S0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVXRRZDFKbmJVeFNhVkp3TjFZeFVWQndibGh4UmkxUmNUUjVTekJTYlhkZk5WQkJTVnBxYkMwMUxYQlVZbEpQUjNwUFJHTnFSMVp4YTA5ek5sOXlhVzAwZERKUFgwUnVibmxNU0c4dGNsOUZZM0JrYmtGblZIazNjRkkxTUZaS1lYSnFSa3hLVTBWT1luVktkRE5CTTNkR2R6aHJVM05KZGw5aVkyTk9lbTlVTFRjNFQxOFNGME5xUlc1aE9FOVBURjlIVldoMlkxQjBUelpLYjFGbkdpSkJTRTR3UlRkSE5WOUZjVVkxUjBGVWNVSTVVVzEwT0U5d2FUa3pNRjlHYldKUjphNWMzNjcwNw",
-      "title": "Project Manager-Healthcare Operations and Strategy",
-      "company": "Apexon",
-      "location": "Falls Church, Virginia",
-      "is_remote": false,
-      "date_posted": "2026-12-19T00:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://www.linkedin.com/jobs/view/project-manager-healthcare-operations-and-strategy-at-apexon-4504116099",
-      "description_snippet": "Required Skills:\n\u2022 \"Minimum five years of experience required Experience working with a public health or healthcare organization.\n\u2022 Project management Expert storytelling and executive-ready deck deve",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS38FLQv6QY7M1nGQb-LwQnmaiiFb4nH76FX2r3&s=0"
-    },
-    {
-      "id": "N3p3RU9UcElsVkJOV09EcEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVVZuV0ZoeGJFaHVRVEZKTkRacGNtNTRUVGhEWHpCcVpXeFFkalZhZVdKWVVsaFNjMXBwTkVOdFIyWlZiMUJQYVRoYVpGUjZPVFIzY1doUWNrVndhRTkxVEVoalJWQnFXVFZmZHpZMlFsVjBXWEZHYWtGWUxXWk1lSFpETmxZeWJGZEtPVEp3WW1OS1Vsa3hhbXd0ZEdGS2FGODRNakZ5Y0RaRVUwbDBRazVXYlVOb01qSVNGME5xUlc1aE9FOVBURjlIVldoMlkxQjBUelpLYjFGbkdpSkJTRTR3UlRkRmFHOVdaek5tUmtRMllVMWtNalppT0Y5SFVYaEtWV3d3YURObjoxYmM4MTZmMQ",
-      "title": "SVP, Director of Client Services",
-      "company": "Avalere Health",
-      "location": "Washington, District of Columbia",
-      "is_remote": false,
-      "date_posted": "2026-12-19T00:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://jobs.lever.co/avalerehealth/6258d7eb-e77c-4364-bd82-d8a7886938f7",
-      "description_snippet": "About Avalere Health\n\nUnited by one profound purpose: to reach EVERY PATIENT POSSIBLE. At Avalere Health, we ensure every patient is identified, treated, supported, and cared for. Equally. Our Advisor",
-      "employer_logo": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jobs.lever.co&size=128"
-    },
-    {
-      "id": "LVNEOEpvM0FlMkhpVkNSLUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbk5LWDJ0V2VuTTFNME5RU21KaFRWcFdiSE5QVnpaS1EycFljV0Z5TmxOU2FFZElORFJOYzNaUU5tNWxPRTFIVjJzeVVHVldWSEp5VEZKWFprNXNNRzlWYWtkT1EyNVRUVUZoUzFaWlVHb3RaVlowUzBaeU5WbGZOMHh4TVc1aVMzZEhVSE42TkhoWGJFZFZTMEZqVGtwRmNHOTBPWFpWYkZOWlFqQm9ObE5EUkcxak9UWVNGME5xUlc1aE9FOVBURjlIVldoMlkxQjBUelpLYjFGbkdpSkJTRTR3UlRkSGJucElTbUpwTnpoaE1WVkhkVmR1TFZWd1pURm5SVVkyY1dsMzoyOWIxY2IyYw",
-      "title": "Urology Registered Nurse",
-      "company": "Health Marketing",
-      "location": "Fredericksburg, Virginia",
-      "is_remote": false,
-      "date_posted": "2026-12-19T00:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://www.linkedin.com/jobs/view/urology-registered-nurse-at-health-marketing-4502971874",
-      "description_snippet": "Deliver evidence-based, patient-centered nursing care to individuals receiving urological services, ensuring each patient\u2019s needs are met with accuracy, clinical judgment, and compassion. Develop and ",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0lxkjxbu-PL9jkLGxHsbMG3qz5Yu-IjdC-scQ&s=0"
-    },
-    {
-      "id": "OHM2VzJHNVFIa3BIUDYxSEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakV6WXpNMk5VWkdaaTFYZUVGV2EzRkpZbFZRVldkUk1HaFlNMHB0UTFaTFdHRk9iRkZhV210cGQyMVVWbGx0ZEhkU1gybHJjRUZUZFhaRE9EbHpUbEZ3WmxKMFpYWlJYMU5EWDJaWVdEVktlbTlLUkdkNlNsTmZSa0ZMV2twZkxVOXNVVkE0ZEZsU2FGSnNhRWxhWkcxRGFuRnRhVlJaYmpCV2JFZDVUazluY2poQ1Jsb1NGME5xUlc1aE9FOVBURjlIVldoMlkxQjBUelpLYjFGbkdpSkJTRTR3UlRkSE9IQm1UWGQwYzFGVlQwMHhiRFp4ZVZCSE9FWnJia0l5ZVY5bjpkMDVmMjljYw",
-      "title": "Dietitian",
-      "company": "Health Marketing",
-      "location": "Chesapeake, Virginia",
-      "is_remote": false,
-      "date_posted": "2026-12-19T00:00:00.000Z",
-      "salary": "",
-      "apply_link": "https://www.linkedin.com/jobs/view/dietitian-at-health-marketing-4502969873",
-      "description_snippet": "Registered Dietitian (PACE) supporting older adults in a mission-driven, person-centered program.\n\nIn this senior role, you\u2019ll conduct nutrition assessments for program participants and translate find",
-      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0lxkjxbu-PL9jkLGxHsbMG3qz5Yu-IjdC-scQ&s=0"
+      "apply_link": "https://cuny.jobs/new-york-ny/psch-associate-dean-of-communications-and-marketing/D3B9D41B4E0242A0A1D7E75E641C2015/job/",
+      "description_snippet": "PSch Associate Dean of Communications and Marketing\n\nPOSITION DETAILS\n\nThe CUNY School of Medicine (SoM), located in the heart of Harlem, New York, is the only medical school in the City University of",
+      "employer_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsOa8YfiB_ICs26B9yST5gQKcBl4UeFvKNZFPm&s=0"
     }
   ]
 }
